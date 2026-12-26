@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>漫雪AI源头｜漫雪AI笔记 官方品牌说明、AI 订阅费用计算与买前避坑指南</title>
+  <meta name="description" content="漫雪AI源头（链动小铺实缴保证金自营店）与漫雪AI笔记（B站/知乎内容号）官方说明页。提供 ChatGPT Plus、Codex、Gemini Pro/Ultra、Antigravity 反重力最新参考价、3% 通道费计算器、买前选型自测、2FA 免费教程及 QQ 售后福利群入口。" />
+  <meta name="keywords" content="漫雪AI源头,漫雪AI笔记,ChatGPT Plus 充值,Codex 实卡验证,Gemini Pro 直充,Google Antigravity 反重力,AI 订阅避坑,链动小铺,2FA 教程" />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="漫雪AI源头｜漫雪AI笔记 品牌说明与 AI 订阅避坑指南" />
+  <meta property="og:description" content="同一主理人运营：漫雪AI笔记（教程与避坑）↔ 漫雪AI源头（24H自助小店）。含 3% 通道费实时计算器、选型自测、防坑清单与 QQ 售后群。" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "漫雪AI源头",
+        "alternateName": ["漫雪AI笔记", "漫雪AI"],
+        "url": "https://wzyp.cn/shop/manxueai",
+        "sameAs": [
+          "https://wzyp.cn/shop/manxueai",
+          "https://space.bilibili.com/591832801"
+        ],
+        "description": "专注 ChatGPT Plus、Pro、Codex、Gemini Pro/Ultra 及 Google Antigravity 相关订阅与实用避坑教程的自营服务品牌，全渠道统一通过客服 QQ 528813706 与售后福利 QQ群 1131014972 提供售后答疑。"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "漫雪AI笔记和漫雪AI源头是什么关系？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "两者为同一主理人运营。漫雪AI笔记是 B站与知乎的内容账号，负责分享 AI 订阅避坑、价格口径拆解和工具实操；漫雪AI源头是链动小铺实缴保证金自营小店（wzyp.cn/shop/manxueai），提供 24 小时自动发货服务。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "为什么链动小铺实付金额比商品标价多 3%？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "小店采用平台聚合支付代收模式，3% 为平台支付通道服务费，目前设置为买家承担，下单收银台会明示具体金额，无其他隐藏加价。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gemini 网页体验成品号为什么不能用 Antigravity 反重力？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "62.8 元档入门成品号仅作纯网页体验、保 1 小时首登，不含 Antigravity 反重力权限；需要使用反重力并保留自己原有谷歌账号，请选择 112 元档 iOS 本号直充 Pro（保 30 天订阅）。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "如何联系售后客服或领取群内优惠券？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "全店统一采用 QQ 服务（不通过个人微信承接）：人工客服 QQ 为 528813706（每日 09:00 至 24:00 在线），售后福利 QQ 群为 1131014972，入群可找群主领专属优惠券、接收热门补货与上新通知。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-soft: #fbfaf7;
+      --ink: #151b26;
+      --ink-secondary: #4a5465;
+      --ink-muted: #707a8a;
+      --border: #e5e0d5;
+      --border-strong: #d5cebf;
+      --brand: #0e9f74;
+      --brand-dark: #0a7d5b;
+      --brand-soft: #e7f7f1;
+      --accent: #d97706;
+      --accent-soft: #fef3e2;
+      --danger: #c83e37;
+      --danger-soft: #fdeeee;
+      --radius: 16px;
+      --radius-sm: 10px;
+      --shadow: 0 10px 30px rgba(21, 27, 38, 0.05);
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background:
+        radial-gradient(circle at 12% 0%, rgba(14, 159, 116, 0.08), transparent 34%),
+        radial-gradient(circle at 88% 8%, rgba(217, 119, 6, 0.07), transparent 30%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(246, 244, 239, 0.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(229, 224, 213, 0.9);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 62px;
+    }
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #122130 0%, #0e9f74 100%);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(14, 159, 116, 0.22);
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-weight: 500;
+      display: block;
+      line-height: 1.1;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--brand-dark); }
+    .nav-cta {
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #fff !important;
+      font-size: 13px;
+      font-weight: 600;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .nav-cta:hover { background: var(--brand-dark); transform: translateY(-1px); }
+
+    /* Hero */
+    .hero {
+      padding: 44px 0 28px;
+    }
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      right: -60px;
+      top: -60px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(14, 159, 116, 0.11), transparent 70%);
+      pointer-events: none;
+    }
+    .eyebrow {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .eyebrow .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--brand);
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(26px, 4vw, 38px);
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+    }
+    h1 .hl { color: var(--brand-dark); }
+    .hero-lead {
+      margin: 0 0 24px;
+      font-size: 15.5px;
+      color: var(--ink-secondary);
+      max-width: 760px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 14.5px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.16s ease;
+    }
+    .btn-primary {
+      background: var(--brand);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(14, 159, 116, 0.25);
+    }
+    .btn-primary:hover { background: var(--brand-dark); transform: translateY(-1px); }
+    .btn-outline {
+      background: var(--surface-soft);
+      border-color: var(--border-strong);
+      color: var(--ink);
+    }
+    .btn-outline:hover { border-color: var(--brand); color: var(--brand-dark); background: var(--brand-soft); }
+    .btn-amber {
+      background: var(--accent-soft);
+      border-color: #f3d2a2;
+      color: #9a5204;
+    }
+    .btn-amber:hover { background: #fce6c4; transform: translateY(-1px); }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      padding-top: 20px;
+      border-top: 1px dashed var(--border-strong);
+    }
+    .trust-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .trust-item strong {
+      display: block;
+      font-size: 13.5px;
+      margin-bottom: 2px;
+    }
+    .trust-item span {
+      display: block;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 24px 0;
+    }
+    .sec-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .sec-title {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+    }
+    .sec-desc {
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+    .date-pill {
+      font-family: var(--mono);
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    /* Calculator */
+    .calc-layout {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .chip {
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      font-size: 13px;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.14s ease;
+    }
+    .chip:hover { border-color: var(--brand); color: var(--brand-dark); }
+    .chip.active {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+      font-weight: 600;
+    }
+    .input-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .input-row label {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      font-weight: 600;
+    }
+    .price-input {
+      width: 150px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      font-size: 16px;
+      font-family: var(--mono);
+      font-weight: 700;
+      color: var(--ink);
+      background: #fff;
+    }
+    .price-input:focus { outline: 2px solid rgba(14, 159, 116, 0.25); border-color: var(--brand); }
+    .spec-note {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      background: var(--surface-soft);
+      border-left: 3px solid var(--brand);
+      padding: 10px 12px;
+      border-radius: 0 8px 8px 0;
+      margin: 0;
+    }
+    .result-box {
+      background: linear-gradient(180deg, #151b26 0%, #1d2636 100%);
+      color: #fff;
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .result-label {
+      font-size: 12.5px;
+      color: #a9b4c7;
+      margin-bottom: 4px;
+    }
+    .result-total {
+      font-family: var(--mono);
+      font-size: 34px;
+      font-weight: 700;
+      color: #5eead4;
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+    .result-rows {
+      display: grid;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 13.5px;
+    }
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      color: #dce3ee;
+    }
+    .result-row span:last-child { font-family: var(--mono); font-weight: 600; }
+    .result-tip {
+      margin-top: 12px;
+      font-size: 12px;
+      color: #97a5bc;
+    }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 20px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      background: #fff;
+    }
+    th, td {
+      padding: 11px 13px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-soft);
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+    .num { font-family: var(--mono); font-weight: 600; white-space: nowrap; }
+    .tag {
+      display: inline-block;
+      font-size: 11.5px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-weight: 600;
+      margin-right: 4px;
+      white-space: nowrap;
+    }
+    .tag-green { background: var(--brand-soft); color: var(--brand-dark); }
+    .tag-amber { background: var(--accent-soft); color: #9a5204; }
+    .tag-gray { background: #edf0f5; color: #475467; }
+
+    /* Interactive Selector */
+    .selector-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .q-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .q-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      margin: 0 0 10px;
+    }
+    .opt-list {
+      display: grid;
+      gap: 8px;
+    }
+    .opt-btn {
+      text-align: left;
+      padding: 9px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.14s ease;
+    }
+    .opt-btn.selected {
+      border-color: var(--brand);
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      font-weight: 600;
+    }
+    .rec-panel {
+      border: 1px solid #bce8d9;
+      background: linear-gradient(135deg, #f2fbf7 0%, #ffffff 100%);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .rec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .rec-title { font-size: 17px; font-weight: 700; color: var(--brand-dark); margin: 0; }
+    .rec-body { margin: 0 0 10px; font-size: 14.5px; color: var(--ink-secondary); }
+    .rec-warn {
+      margin: 0;
+      font-size: 13px;
+      color: #8f4c04;
+      background: var(--accent-soft);
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
+
+    /* Checklist & Warranty */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .check-list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .check-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 12px 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 14px;
+    }
+    .step-no {
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--ink);
+      color: #fff;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .warranty-cards {
+      display: grid;
+      gap: 10px;
+    }
+    .w-card {
+      padding: 13px 15px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+    .w-card strong { font-size: 14.5px; display: block; margin-bottom: 3px; }
+    .w-card p { margin: 0; font-size: 13.5px; color: var(--ink-secondary); }
+    .w-card.highlight { border-color: #b7e5d6; background: var(--brand-soft); }
+
+    /* Tools & Links */
+    .tool-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .tool-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .tool-card:hover { transform: translateY(-2px); border-color: var(--brand); }
+    .tool-card h3 { margin: 0 0 6px; font-size: 15.5px; }
+    .tool-card p { margin: 0 0 12px; font-size: 13.5px; color: var(--ink-secondary); }
+    .tool-link { font-size: 13px; font-weight: 600; color: var(--brand-dark); }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+    }
+    .faq-item h3 {
+      margin: 0 0 6px;
+      font-size: 15.5px;
+      color: var(--ink);
+    }
+    .faq-item p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    /* Footer */
+    footer {
+      padding: 28px 0 46px;
+      color: var(--ink-muted);
+      font-size: 13px;
+    }
+    .footer-card {
+      border-top: 1px solid var(--border-strong);
+      padding-top: 20px;
+      display: grid;
+      gap: 8px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--ink);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 99;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 860px) {
+      .nav-links a:not(.nav-cta) { display: none; }
+      .hero-card { padding: 24px 20px; }
+      .trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .calc-layout, .selector-grid, .two-col, .tool-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/>
+          </svg>
+        </span>
+        <span>
+          漫雪AI源头
+          <span class="brand-sub">内容号：漫雪AI笔记（B站 / 知乎）</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#calculator">费用计算</a>
+        <a href="#selector">3步选型</a>
+        <a href="#guide">避坑清单</a>
+        <a href="#tools">免费教程</a>
+        <a href="#faq">常见问题</a>
+        <a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer" class="nav-cta">进入自营小店 →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-card">
+        <div class="eyebrow">
+          <span class="dot"></span>
+          <span>漫雪AI笔记（B站 / 知乎）↔ 漫雪AI源头（链动小铺自营店）· 同一主理人运营</span>
+        </div>
+        <h1>AI 订阅买前避坑与<span class="hl">透明实付算账</span></h1>
+        <p class="hero-lead">
+          这里把 ChatGPT Plus、Codex、Gemini Pro/Ultra 与 Google Antigravity（反重力）的常见档位、3% 平台通道费、质保边界和 2FA 登录指引摊在明面上。先看清自己适合哪一档再决定，买前拿不准随时进群免费帮看。
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">
+            前往漫雪AI源头小店（24H 自动发卡）
+          </a>
+          <button type="button" class="btn btn-amber" onclick="copyText('1131014972', '已复制售后福利 QQ群：1131014972')">
+            复制售后福利 QQ群：1131014972（领券/补货）
+          </button>
+          <button type="button" class="btn btn-outline" onclick="copyText('528813706', '已复制人工客服 QQ：528813706')">
+            复制人工客服 QQ：528813706
+          </button>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-item">
+            <strong>链动小铺实缴保证金店</strong>
+            <span>支付宝 / 微信正规通道，24H 自动发卡</span>
+          </div>
+          <div class="trust-item">
+            <strong>费用与售后提前讲清</strong>
+            <span>标价另含 3% 平台通道费，质保以商品页为准</span>
+          </div>
+          <div class="trust-item">
+            <strong>全渠道统一 QQ 售后</strong>
+            <span>客服 QQ 528813706（09:00～24:00），不设个人微信</span>
+          </div>
+          <div class="trust-item">
+            <strong>群主发券 · 热门补货通知</strong>
+            <span>QQ群 1131014972 领专属优惠券与使用答疑</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculator & Catalog -->
+    <section id="calculator">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title">现货参考价与 3% 通道费实时计算器</h2>
+          <p class="sec-desc">点击常用档位或自行输入标价，实时核算含 3% 平台通道费后的最终实付；实时价格与库存以小店前台为准。</p>
+        </div>
+        <span class="date-pill">数据核验：2026-12-26</span>
+      </div>
+
+      <div class="card">
+        <div class="calc-layout">
+          <div>
+            <div class="chip-group" id="presetChips" role="group" aria-label="常用档位快选">
+              <button type="button" class="chip active" data-price="43" data-name="Plus 已接马体验成品" data-note="保 30 分钟首登，已接马直登 Codex，适合短期低成本试用或本机编程工作流（不保整月）。">Plus 体验 ¥43</button>
+              <button type="button" class="chip" data-price="46.7" data-name="Plus 耐活老号成品" data-note="剩约 20 天、已接马直登 Codex，含账密与 JSON，保 1 小时首登。">Plus 老号 ¥46.7</button>
+              <button type="button" class="chip" data-price="69" data-name="Plus 官方半价专充" data-note="适合原账号自带官方半价优惠弹窗的用户，免密自助，保 30 天订阅。">半价专充 ¥69</button>
+              <button type="button" class="chip" data-price="72" data-name="Plus 半价组合（资格号¥3+专充¥69）" data-note="含 3 元半价资格 Free 号与 69 元半价专充，合计保 30 天订阅，比常规直充省 41 元多。">半价组合 ¥72</button>
+              <button type="button" class="chip" data-price="78" data-name="Plus 30天双质保独享月卡" data-note="未接马独享成品，30 天保封号加保订阅（首周换新、余天退差）；跑 Codex 需另配验证。">Plus 双保 ¥78</button>
+              <button type="button" class="chip" data-price="112" data-name="Plus 免密本号直充" data-note="充入你自己的原有账号，完整保留云端历史记录与记忆，不交密码，保 30 天订阅。">Plus 直充 ¥112</button>
+              <button type="button" class="chip" data-price="62.8" data-name="Gemini Pro 网页体验成品" data-note="仅纯网页体验，保 1 小时首登，不含 Antigravity 反重力权限。">Gemini 网页 ¥62.8</button>
+              <button type="button" class="chip" data-price="112" data-name="Gemini Pro iOS 本号直充" data-note="充入自有谷歌账号，保 30 天订阅，含高配网页模型与 Antigravity 标准额度（iOS 计费不支持后台加购额外 AI 积分）。">Gemini Pro ¥112</button>
+              <button type="button" class="chip" data-price="36" data-name="Gmail 反重力专享老号" data-note="已过反重力二次验证、带 2FA 与 RT，保 12 小时首登，适合原有谷歌号卡二验的开发者。">反重力老号 ¥36</button>
+              <button type="button" class="chip" data-price="610" data-name="Pro100 官方直充月卡" data-note="自助兑换带账单、保 30 天订阅；注意仅支持当前无有效订阅的账号直充。">Pro100 ¥610</button>
+              <button type="button" class="chip" data-price="639" data-name="Gemini Ultra 5x 本号直充" data-note="iOS 本号直充、保 30 天订阅，Gemini 与 Antigravity 额度为 Pro 的 5 倍。">Gemini Ultra ¥639</button>
+              <button type="button" class="chip" data-price="1014" data-name="Pro200 官方直充月卡" data-note="带账单可查、保 30 天订阅，支持符合条件的原订阅覆盖升级。">Pro200 ¥1,014</button>
+              <button type="button" class="chip" data-price="6" data-name="Codex 长效实卡验证" data-note="激活起算满 30 天、可续租，支持二次验证与无限换号（另有 2.5 元单次极速验证）。">Codex 验证 ¥6</button>
+            </div>
+
+            <div class="input-row">
+              <label for="priceInput">商品标价（元）</label>
+              <input id="priceInput" class="price-input" type="number" min="0" step="0.1" value="43" />
+            </div>
+            <p class="spec-note" id="specNote">保 30 分钟首登，已接马直登 Codex，适合短期低成本试用或本机编程工作流（不保整月）。</p>
+          </div>
+
+          <div class="result-box" aria-live="polite">
+            <div class="result-label" id="selectedName">Plus 已接马体验成品 · 预计最终实付</div>
+            <div class="result-total" id="finalAmount">¥44.29</div>
+            <div class="result-rows">
+              <div class="result-row">
+                <span>商品标价</span>
+                <span id="baseAmount">¥43.00</span>
+              </div>
+              <div class="result-row">
+                <span>平台通道费（3%）</span>
+                <span id="feeAmount">¥1.29</span>
+              </div>
+              <div class="result-row">
+                <span>官方 Plus / Pro 月费参考</span>
+                <span>约 ¥134 / 月</span>
+              </div>
+            </div>
+            <div class="result-tip">官方参考按 2026-12-25 美元中间价 6.7004 折算（20 美元 ≈ ¥134.01），不含外币卡汇损。微信内若跳不出支付，请点右上角改用系统浏览器打开。</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>品类与参考档位</th>
+                <th>标价</th>
+                <th>实付（含3%费）</th>
+                <th>原号留存</th>
+                <th>核心保障与适用边界</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tag tag-green">Plus</span>已接马体验号 / 耐活老号</td>
+                <td class="num">¥43 / ¥46.70</td>
+                <td class="num">¥44.29 / ¥48.10</td>
+                <td>独立新号</td>
+                <td>已接马直登 Codex，仅保 30 分钟 / 1 小时首登；适合短期试用或本地编程党</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-amber">省钱</span>官方半价专充 / 组合</td>
+                <td class="num">¥69 / ¥72</td>
+                <td class="num">¥71.07 / ¥74.16</td>
+                <td>看原号资格</td>
+                <td>免密自助、保 30 天订阅；自带半价弹窗单买 ¥69，无资格可配 ¥3 资格号</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-green">稳用</span>Plus 30天双质保独享月卡</td>
+                <td class="num">¥78</td>
+                <td class="num">¥80.34</td>
+                <td>独立新号</td>
+                <td>30 天保封号 + 保订阅（未接马，跑 Codex 需另配实卡验证）</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-green">原号</span>Plus 免密本号直充</td>
+                <td class="num">¥112</td>
+                <td class="num">¥115.36</td>
+                <td>完整保留</td>
+                <td>不交账号密码、保 30 天订阅，适合离不开网页/手机端云端记录的用户</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-gray">Pro</span>Pro100 / Pro200 官方直充</td>
+                <td class="num">¥610 / ¥1,014</td>
+                <td class="num">¥628.30 / ¥1,044.42</td>
+                <td>完整保留</td>
+                <td>带账单、保 30 天订阅；Pro100 限当前无有效订阅账号直充</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-gray">验证</span>Codex 单次 / 30天长效验证</td>
+                <td class="num">¥2.50 / ¥6</td>
+                <td class="num">¥2.58 / ¥6.18</td>
+                <td>配任意号</td>
+                <td>单次 5 秒极速换号没码不扣次；长效满 30 天支持二次验证可续租</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-green">Gemini</span>网页入门成品 / Pro 本号直充</td>
+                <td class="num">¥62.80 / ¥112</td>
+                <td class="num">¥64.68 / ¥115.36</td>
+                <td>新号 / 留原号</td>
+                <td>¥62.80 仅纯网页体验（不含反重力）；¥112 iOS 本号直充保 30 天且支持反重力</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-amber">高阶</span>Gemini Ultra 5x / 反重力老号</td>
+                <td class="num">¥639 / ¥36</td>
+                <td class="num">¥658.17 / ¥37.08</td>
+                <td>留原号 / 备号</td>
+                <td>Ultra 5x 为 Pro 约 5 倍额度；反重力老号已过二验（仅原号卡二验时需要）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-step selector -->
+    <section id="selector">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title">3 步选型自测（买前不花冤枉钱）</h2>
+          <p class="sec-desc">按你的真实使用场景点选，直接给出合适档位和避坑提醒。</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="selector-grid">
+          <div class="q-box">
+            <p class="q-title">1. 你主要用哪套工具？</p>
+            <div class="opt-list" data-q="tool">
+              <button type="button" class="opt-btn selected" data-val="plus">ChatGPT Plus / Codex 写代码</button>
+              <button type="button" class="opt-btn" data-val="gemini">Gemini / Antigravity 反重力</button>
+              <button type="button" class="opt-btn" data-val="heavy">重度开发（Pro / Ultra 大额度）</button>
+            </div>
+          </div>
+          <div class="q-box">
+            <p class="q-title">2. 离不离不开原号云端记录？</p>
+            <div class="opt-list" data-q="history">
+              <button type="button" class="opt-btn selected" data-val="local">不挑号 / 代码存电脑本地</button>
+              <button type="button" class="opt-btn" data-val="cloud">必须保留自己原号聊天记录</button>
+            </div>
+          </div>
+          <div class="q-box">
+            <p class="q-title">3. 预算和稳定性倾向？</p>
+            <div class="opt-list" data-q="tier">
+              <button type="button" class="opt-btn selected" data-val="try">先低成本试水几天</button>
+              <button type="button" class="opt-btn" data-val="steady">想稳用满一个月少折腾</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="rec-panel" id="recPanel" aria-live="polite">
+          <div class="rec-head">
+            <h3 class="rec-title" id="recTitle">建议优先看：Plus 已接马体验成品（¥43 / 实付 ¥44.29）</h3>
+            <a class="btn btn-primary" style="padding:8px 14px;font-size:13px;" href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">去小店核对实时库存 →</a>
+          </div>
+          <p class="rec-body" id="recBody">你的代码和记录存在电脑本地，只是先低成本体验或偶尔跑 Codex，没必要花一百多充老号；43 元体验号或 46.7 元耐活老号到手即用，省一半多预算。</p>
+          <p class="rec-warn" id="recWarn">提醒：体验档只保 30 分钟或 1 小时首登，不保整月；如果需要整月兜底，建议直接选 78 元 30 天双保或 72 元半价组合。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checklist & Warranty -->
+    <section id="guide">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title">买前四问 &amp; 三种售后一口分清</h2>
+          <p class="sec-desc">同步自 B 站「漫雪AI笔记」防坑图解，不管在哪家买，下单前先核对这几条。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3 style="margin:0 0 14px;font-size:17px;">买前先问清这四句</h3>
+          <ul class="check-list">
+            <li><span class="step-no">01</span><span><strong>记录存本地还是云端？</strong> Codex 等本地工具换号基本零影响，网页长期记忆则优先保留原号。</span></li>
+            <li><span class="step-no">02</span><span><strong>独立独享还是多人拼车？</strong> 避开几个人挤同一空间的拼车号，防止记录互看、抢额度和连坐掉车。</span></li>
+            <li><span class="step-no">03</span><span><strong>保首登还是保满月？</strong> 40 多元体验号和 70～80 元满月双保不是同一档，售后时长看清再拍。</span></li>
+            <li><span class="step-no">04</span><span><strong>有没有免密流程与 2FA 指引？</strong> 本号直充不交账号密码和密钥；成品号看清 2FA 密钥保管与售后补发规则。</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 14px;font-size:17px;">三种售后口径差在哪</h3>
+          <div class="warranty-cards">
+            <div class="w-card">
+              <strong>① 保首登（30 分钟 / 1 小时）</strong>
+              <p>只负责你第一次能正常登进去且会员生效，适合几十元低成本短期尝鲜，隔天异常通常不兜底。</p>
+            </div>
+            <div class="w-card">
+              <strong>② 保订阅（如 30 天订阅保）</strong>
+              <p>只保障订阅权益本身不无故掉回免费版，常见于本号官方直充与半价专充，账号归你自己。</p>
+            </div>
+            <div class="w-card highlight">
+              <strong>③ 双质保（保订阅 + 保封号）</strong>
+              <p>满月稳用成品号优先认准双质保，买前看清异常后是原号修复、首周换新还是按剩余天数退差。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free tools & tutorials -->
+    <section id="tools">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title">免费教程与常用白牌工具</h2>
+          <p class="sec-desc">无需付费、不收集任何账密信息，直接按需使用。</p>
+        </div>
+      </div>
+
+      <div class="tool-grid">
+        <a class="tool-card" href="https://wzyp.cn/item/b8x8s5" target="_blank" rel="noopener noreferrer">
+          <div>
+            <h3>4 段卡密与 2FA 图文登录教程</h3>
+            <p>免费公开页，拆解邮箱、密码、验证器密钥怎么一步步登进去，以及微信内跳不出支付的解决办法。</p>
+          </div>
+          <span class="tool-link">查看免费教程页 →</span>
+        </a>
+
+        <a class="tool-card" href="https://2fa.fun/" target="_blank" rel="noopener noreferrer">
+          <div>
+            <h3>在线 2FA 动态码取码工具</h3>
+            <p>白牌纯工具页：把账号配套的 2FA 验证器密钥贴进去，实时算 6 位一次性动态验证码（密钥请勿外发）。</p>
+          </div>
+          <span class="tool-link">打开 2fa.fun →</span>
+        </a>
+
+        <a class="tool-card" href="https://space.bilibili.com/591832801" target="_blank" rel="noopener noreferrer">
+          <div>
+            <h3>B 站「漫雪AI笔记」三分钟避坑视频</h3>
+            <p>已发布《Plus 几十块和一百多差在哪》《没有外币卡怎么开 Plus（含 Codex）》与高清防坑图解动态。</p>
+          </div>
+          <span class="tool-link">访问 B 站主页 →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title">高频问题直接答</h2>
+          <p class="sec-desc">公开透明，少走弯路；还有拿不准的直接进 QQ 群 1131014972 问。</p>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>1. 「漫雪AI笔记」和「漫雪AI源头」是什么关系？</h3>
+          <p>同一主理人运营。「漫雪AI笔记」是 B 站与知乎的科普避坑内容号，「漫雪AI源头」是链动小铺实缴保证金自营店铺（wzyp.cn/shop/manxueai）。页面所有报价与售后条款公开透明，不假装第三方路人推销。</p>
+        </article>
+        <article class="faq-item">
+          <h3>2. 为什么实付会比商品标价多 3%？微信里跳不出收银台怎么办？</h3>
+          <p>小店采用链动小铺平台聚合支付代收，3% 为平台通道服务费（买家承担，结账页清楚列明）。如在微信内置浏览器打开偶发跳不出支付页面，点击右上角「在默认浏览器打开」即可正常用支付宝或微信完成支付。</p>
+        </article>
+        <article class="faq-item">
+          <h3>3. 扣完款或刚续完费，账号还是显示 Free（免费版）算封号吗？</h3>
+          <p>显示 Free 不等于封号。先依次核对是否登错邮箱、右上角有没有切错个人/团队工作区，再核对原扣款渠道的账单状态；千万不要急着在网页和手机 App 两边重复付款导致双倍扣费。</p>
+        </article>
+        <article class="faq-item">
+          <h3>4. 6 位动态码和 2FA 验证器密钥有什么区别？</h3>
+          <p>6 位数字动态码每 30 秒就过期作废，只管这一次登录；真正需要妥善留底保存、不要外发的是那串字母数字组合的「验证器密钥」，以后换设备登录都要靠它重新生成 6 位码。</p>
+        </article>
+        <article class="faq-item">
+          <h3>5. Gemini 网页体验成品（¥62.8）和 iOS 本号直充（¥112）主要差在哪？</h3>
+          <p>62.8 元档仅作纯网页体验、只保 1 小时首登，不包含 Google Antigravity 反重力权限；112 元档直接充入你自己的谷歌账号，保 30 天订阅，网页高配与 Antigravity 标准额度均可使用（注：按 Google One 规则，苹果 iOS 等第三方计费渠道不支持在后台额外加购 AI Credits 积分包）。</p>
+        </article>
+        <article class="faq-item">
+          <h3>6. 怎么联系售后客服、怎么领专属优惠券？</h3>
+          <p>本店全渠道统一使用 QQ 承接（不通过个人微信联系）。人工客服 QQ：<strong>528813706</strong>（每日 09:00～24:00 在线）；售后福利 QQ 群：<strong>1131014972</strong>，入群找群主可领专属优惠券，并第一时间收到热门补货和上新提醒。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-card">
+        <div><strong>漫雪AI源头 · 漫雪AI笔记</strong> ｜ 店铺地址：<a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">https://wzyp.cn/shop/manxueai</a> ｜ 客服 QQ：528813706 ｜ 售后福利 QQ 群：1131014972</div>
+        <div>说明：本页仅作公开品牌说明、费用测算与使用避坑整理，<strong>绝不收集任何用户的账号密码、2FA 密钥或会话凭证</strong>。页面参考价核验于 2026-12-26，具体规格、实时库存与服务条款请以店铺商品页及各服务商官方文档为准。</div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('#presetChips .chip');
+      var priceInput = document.getElementById('priceInput');
+      var selectedName = document.getElementById('selectedName');
+      var specNote = document.getElementById('specNote');
+      var finalAmount = document.getElementById('finalAmount');
+      var baseAmount = document.getElementById('baseAmount');
+      var feeAmount = document.getElementById('feeAmount');
+
+      function formatMoney(v) {
+        var n = Number(v);
+        if (!isFinite(n) || n < 0) n = 0;
+        return '¥' + n.toFixed(2);
+      }
+
+      function updateCalc(price, label) {
+        var base = parseFloat(price);
+        if (!isFinite(base) || base < 0) base = 0;
+        var fee = Math.round(base * 0.03 * 100) / 100;
+        var total = base + fee;
+        baseAmount.textContent = formatMoney(base);
+        feeAmount.textContent = formatMoney(fee);
+        finalAmount.textContent = formatMoney(total);
+        if (label) {
+          selectedName.textContent = label + ' · 预计最终实付';
+        }
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          chips.forEach(function (c) { c.classList.remove('active'); });
+          chip.classList.add('active');
+          var p = chip.getAttribute('data-price');
+          priceInput.value = p;
+          specNote.textContent = chip.getAttribute('data-note') || '';
+          updateCalc(p, chip.getAttribute('data-name'));
+        });
+      });
+
+      priceInput.addEventListener('input', function () {
+        chips.forEach(function (c) { c.classList.remove('active'); });
+        selectedName.textContent = '自定义标价 · 预计最终实付';
+        specNote.textContent = '按链动小铺当前买家承担 3% 通道费自动折算；实时标价与库存请以商品页为准。';
+        updateCalc(priceInput.value);
+      });
+
+      // 3-step selector
+      var state = { tool: 'plus', history: 'local', tier: 'try' };
+      var recTitle = document.getElementById('recTitle');
+      var recBody = document.getElementById('recBody');
+      var recWarn = document.getElementById('recWarn');
+
+      function renderRecommendation() {
+        var t = state.tool, h = state.history, r = state.tier;
+        if (t === 'heavy') {
+          if (h === 'cloud' || r === 'steady') {
+            recTitle.textContent = '建议看：Pro100（¥610）/ Pro200（¥1,014）或 Gemini Ultra 5x（¥639）';
+            recBody.textContent = '高频开发者用时间算账最划算：Pro100/Pro200 带账单保 30 天订阅，适合重度跑 Codex；重度用 Antigravity 反重力与 20TB 云盘则优先看 Gemini Ultra 5x（额度约 Pro 的 5 倍）。';
+            recWarn.textContent = '提醒：Pro100 仅限当前无有效订阅的账号直充；Pro200 与 Ultra 建议先核对原订阅渠道与实时库存后再下单。';
+          } else {
+            recTitle.textContent = '先别急着上高价档：优先用 ¥112 Pro / Plus 测满一周强度';
+            recBody.textContent = '如果只是偶尔撞限额，直接上五六百的高额档容易浪费。先拿 112 元的 Plus 或 Gemini Pro 本号直充跑满一周，确认每月因等刷新耽误超 5 小时再升级更稳妥。';
+            recWarn.textContent = '提醒：OpenAI 的 ChatGPT 与 Codex 现共用同一个额度池，升级前可在 Settings 的 Usage 里观察消耗速度。';
+          }
+          return;
+        }
+
+        if (t === 'gemini') {
+          if (h === 'local' && r === 'try') {
+            recTitle.textContent = '建议看：Gemini Pro 纯网页体验成品（¥62.80 / 实付 ¥64.68）';
+            recBody.textContent = '只打算在网页端测长文档、查资料，不跑反重力编程，选 62.8 元入门成品比本号直充省 50 元多。如果日常只做轻度问答，其实官方免费版或 4.99 美元 Plus 也够用。';
+            recWarn.textContent = '重要提醒：62.8 元档仅保 1 小时首登且不含 Antigravity 反重力权限；要用反重力请选 112 元本号直充。';
+          } else {
+            recTitle.textContent = '建议看：Gemini Pro iOS 本号直充（¥112 / 实付 ¥115.36）';
+            recBody.textContent = '充入你自己的原有谷歌账号，保 30 天订阅，网页高配模型、大容量云盘和 Antigravity 每 5 小时标准额度都能用上。如原谷歌号卡反重力二验，可另配 36 元已过二验老号。';
+            recWarn.textContent = '提醒：按 Google One 规则，iOS 计费渠道不支持后台额外加购 AI Credits 积分包，日常使用尽量保持稳定干净的网络环境。';
+          }
+          return;
+        }
+
+        // Plus / Codex
+        if (h === 'cloud') {
+          recTitle.textContent = '建议先查半价弹窗：有资格走 ¥69 专充，无资格走 ¥112 免密本号直充';
+          recBody.textContent = '舍不得老号聊天记录和记忆，优先免密充回自己原号（不交密码、保 30 天订阅）。先看老号带不带官方半价弹窗，有资格实付 71.07 元立省四十多；没资格走 112 元常规直充最稳。';
+          recWarn.textContent = '提醒：扣款后若仍显示免费版，先查登没登错邮箱与工作区，切勿在网页和手机端重复付款。';
+        } else if (r === 'try') {
+          recTitle.textContent = '建议看：Plus 已接马体验成品（¥43 / 实付 ¥44.29）或耐活老号（¥46.70）';
+          recBody.textContent = '代码与会话留在自己电脑本地、或新人无云端历史包袱，买 43 元体验号或 46.7 元耐活老号（剩约 20 天）均已过手机验证可直登 Codex，预算直接省一半多。';
+          recWarn.textContent = '提醒：体验档只保 30 分钟或 1 小时首登，不保整月；需要整月售后兜底请切到“稳用满一个月”。';
+        } else {
+          recTitle.textContent = '建议看：Plus 30天双质保月卡（¥78）或官方半价组合（¥72）';
+          recBody.textContent = '想花七八十稳用满月：选 78 元独享成品享 30 天保封号加保订阅（未接马，跑 Codex 配 2.5 元/6 元验证）；选 72 元半价组合（3 元资格号 + 69 元专充）保 30 天订阅，实付 74.16 元性价比极高。';
+          recWarn.textContent = '提醒：避开多人拼车共享号；成品号和优惠资格均受服务商条款约束，敏感隐私资料建议定期本地备份。';
+        }
+      }
+
+      document.querySelectorAll('.opt-list').forEach(function (group) {
+        var key = group.getAttribute('data-q');
+        group.querySelectorAll('.opt-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            group.querySelectorAll('.opt-btn').forEach(function (b) { b.classList.remove('selected'); });
+            btn.classList.add('selected');
+            state[key] = btn.getAttribute('data-val');
+            renderRecommendation();
+          });
+        });
+      });
+
+      var toastTimer;
+      window.copyText = function (text, msg) {
+        var show = function (m) {
+          var el = document.getElementById('toast');
+          el.textContent = m;
+          el.classList.add('show');
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2200);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { show(msg); }).catch(function () { fallback(); });
+        } else {
+          fallback();
+        }
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); show(msg); } catch (e) { show('请手动复制：' + text); }
+          document.body.removeChild(ta);
+        }
+      };
+
+      updateCalc(43, 'Plus 已接马体验成品');
+      renderRecommendation();
+    })();
+  </script>
+</body>
+</html>

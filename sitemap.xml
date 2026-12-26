@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- 部署到 Workbuddy 并绑定正式地址后，请将下方 loc 替换为你的实际线上访问域名 -->
+  <url>
+    <loc>https://YOUR-DOMAIN.EXAMPLE/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
