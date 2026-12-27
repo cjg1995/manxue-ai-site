@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cjg1995.github.io/manxue-ai-site/sitemap.xml
+Sitemap: https://manxueai.top/sitemap.xml
