@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>4 段式成品号 2FA 怎么登录？扣款成功仍显示免费版排查指南｜漫雪AI源头</title>
-  <meta name="description" content="拿到邮箱、密码、2FA 密钥的 4 段式成品号怎么一步步登录？解释 6 位动态码与 2FA 验证器密钥区别，以及 ChatGPT Plus 扣款成功或续费后突然显示 Free（免费版）的三步排查方法，防止重复付款。" />
-  <meta name="keywords" content="2FA 动态码怎么用,2FA 验证器密钥,4段式卡密登录教程,ChatGPT 扣款成功还是免费版,Plus 变 Free 是封号吗,微信跳不出支付怎么办,漫雪AI源头" />
+  <title>4 段式卡密 2FA 登录步骤与扣款仍显示免费版排查｜漫雪AI笔记</title>
+  <meta name="description" content="拿到邮箱、密码和 2FA 密钥后怎么一步步登录，解释 6 位动态码与验证器密钥的区别，以及 ChatGPT Plus 扣款后仍显示免费版的三步核对顺序。" />
+  <meta name="keywords" content="2FA 动态码怎么用,2FA 验证器密钥,4段式卡密登录教程,ChatGPT 扣款成功还是免费版,漫雪AI笔记" />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://cjg1995.github.io/manxue-ai-site/2fa-login-and-free-fix.html" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="4 段式成品号 2FA 登录步骤 &amp; 扣款仍是免费版排查指南" />
+  <meta property="og:title" content="4 段式卡密 2FA 登录步骤与扣款仍显示免费版排查" />
   <meta property="og:url" content="https://cjg1995.github.io/manxue-ai-site/2fa-login-and-free-fix.html" />
   <link rel="stylesheet" href="./article.css" />
   <script type="application/ld+json">
@@ -19,8 +19,8 @@
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "漫雪AI源头首页", "item": "https://cjg1995.github.io/manxue-ai-site/" },
-          { "@type": "ListItem", "position": 2, "name": "2FA 登录与免费版异常排查", "item": "https://cjg1995.github.io/manxue-ai-site/2fa-login-and-free-fix.html" }
+          { "@type": "ListItem", "position": 1, "name": "漫雪AI笔记首页", "item": "https://cjg1995.github.io/manxue-ai-site/" },
+          { "@type": "ListItem", "position": 2, "name": "2FA 登录步骤与免费版排查", "item": "https://cjg1995.github.io/manxue-ai-site/2fa-login-and-free-fix.html" }
         ]
       },
       {
@@ -28,18 +28,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "ChatGPT Plus 刚开的会员突然显示 Free（免费版），是封号了吗？",
+            "name": "ChatGPT Plus 扣完款或刚续费仍显示 Free，算封号吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "显示 Free 不等于封号。先检查是否登录错邮箱、右上角是否切换错了个人或团队工作区，再核对原扣款渠道的账单状态；未核实前切勿在网页端和手机端重复付款。"
+              "text": "能正常登进去但显示免费版，通常不算封号。先查是否登错邮箱、右上角有没有切错工作区，再核对原扣款渠道账单状态，核实清楚前不要在网页和手机端重复付款。"
             }
           },
           {
             "@type": "Question",
-            "name": "登录时 6 位动态码和 2FA 验证器密钥有什么区别？",
+            "name": "6 位动态码和 2FA 验证器密钥有什么区别？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "6 位数字动态码每 30 秒刷新作废，只管当次登录；验证器密钥是一串固定字母数字组合，粘贴到 2fa.fun 或 Authenticator 验证器里可随时重新算出新的 6 位动态码，必须妥善留底且不要外发。"
+              "text": "6 位数字动态码每 30 秒刷新作废，只管这一次登录；验证器密钥是一串固定字符，贴到 2fa.fun 或 Authenticator 里随时能算出新的 6 位码，必须留底保存且不要发给别人。"
             }
           }
         ]
@@ -51,88 +51,73 @@
 <body>
   <header class="topbar">
     <div class="wrap topbar-in">
-      <a class="brand" href="./index.html">
-        <span class="brand-dot" aria-hidden="true">✦</span>
-        <span>漫雪AI源头 · 漫雪AI笔记</span>
-      </a>
+      <a class="brand" href="./index.html">漫雪AI笔记</a>
       <nav class="nav">
-        <a href="./index.html">主要品类</a>
-        <a href="./chatgpt-plus-recharge.html">Plus 充值</a>
+        <a href="./index.html">首页</a>
+        <a href="./chatgpt-plus-recharge.html">Plus 说明</a>
         <a href="./codex-phone-verify.html">Codex 验证</a>
-        <a href="./gemini-pro-antigravity.html">Gemini 反重力</a>
-        <a class="nav-cta" href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">进入小店 →</a>
+        <a href="./gemini-pro-antigravity.html">反重力与 Gemini</a>
+        <a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">小店 ↗</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
-    <div class="crumb"><a href="./index.html">首页</a> / 2FA 登录教程与扣款异常排查</div>
-    <article class="article-card">
-      <div class="meta-row">
-        <span class="pill">免费实用教程</span>
-        <span>适用人群：成品号新手 / 遇订阅显示异常用户</span>
-      </div>
-      <h1>拿到 4 段式成品号怎么用 2FA 登录？扣款成功仍显示免费版怎么排？</h1>
+    <div class="crumb"><a href="./index.html">首页</a> / 2FA 登录步骤与免费版排查</div>
+    <article>
+      <h1>4 段式卡密 2FA 登录步骤与扣款仍显示免费版排查</h1>
       <p class="lead">
-        买完账号对着 <code>邮箱----密码----2FA密钥</code> 一头雾水，或者刚充完 Plus 刷新一看还是 Free？别慌，按下面两套实操步骤 2 分钟就能自己排查清楚。
+        第一次拿到 <code>邮箱----密码----2FA密钥</code> 不知道怎么填，或者刚充完会员刷新还是显示 Free，按下面两段顺序排查，一般两分钟就能弄清原因。
       </p>
 
-      <h2>一、4 段式成品号怎么用 2FA 双重验证登录？</h2>
+      <h2>一、4 段式卡密怎么用 2FA 登录</h2>
       <ol>
-        <li><strong>拆分发货内容</strong>：自动发货的卡密通常按 <code>----</code> 分隔，前两段是登录邮箱和账号密码，后面一段长字母数字组合是 <strong>2FA 验证器密钥</strong>（部分号还附带独立收件邮箱链接或辅助信息）。</li>
-        <li><strong>用邮箱和密码正常登录</strong>：打开官方网页或客户端，手输邮箱与密码登录（注意不要点「第三方快捷登录」）。</li>
-        <li><strong>实时生成 6 位动态码</strong>：页面提示输入双重验证码时，打开纯白牌工具 <a href="https://2fa.fun/" target="_blank" rel="noopener noreferrer" style="color:#0a7d5b;text-decoration:underline;">https://2fa.fun/</a>（或手机装 Google Authenticator / Microsoft Authenticator），把那串 2FA 验证器密钥贴进去，立刻得到 6 位数字动态码，在 30 秒倒计时内填入即可登录。</li>
-        <li><strong>妥善留底保存</strong>：6 位数字动态码过 30 秒就过期，真正要长期留底保存、且不要发给陌生人的是那串 <strong>2FA 验证器密钥</strong>。</li>
+        <li><strong>先按分隔符拆字段</strong>。自动发出的卡密一般用 <code>----</code> 隔开，前两段是登录邮箱和密码，后面那串长字母数字组合是 2FA 验证器密钥，有的号还会附带收件邮箱网址或辅助信息。</li>
+        <li><strong>手输邮箱和密码登录</strong>。打开官方网页或客户端，手动输入邮箱和密码，不要点第三方快捷登录。</li>
+        <li><strong>实时算 6 位动态码</strong>。页面跳出双重验证输入框时，打开 <a href="https://2fa.fun/" target="_blank" rel="noopener noreferrer">2fa.fun</a>，或者用手机上的 Google Authenticator、Microsoft Authenticator，把 2FA 密钥贴进去，就能看到 6 位数字动态码，在 30 秒倒计时结束前填进登录页。</li>
+        <li><strong>把密钥留好底</strong>。6 位动态码过 30 秒就作废，以后换设备登录全靠那串固定字符的 2FA 密钥重新算，记在本地笔记里，不要发给陌生人。</li>
       </ol>
-      <p>想看带完整截图的步骤演示，可直接查看小店免费图文教程页：<a href="https://wzyp.cn/item/b8x8s5" target="_blank" rel="noopener noreferrer" style="color:#0a7d5b;text-decoration:underline;">https://wzyp.cn/item/b8x8s5</a>。</p>
+      <p>想对照截图一步步看，可以直接翻我挂在小店里的免费图文页 <a href="https://wzyp.cn/item/b8x8s5" target="_blank" rel="noopener noreferrer">wzyp.cn/item/b8x8s5</a>，不用下单就能打开。</p>
 
-      <h2>二、扣款成功或刚续费，账号仍显示 Free（免费版）怎么排查？</h2>
-      <p><strong>记住第一条结论：页面显示免费版不等于封号。</strong>只要账号还能正常登录进去，按以下三步依次核对：</p>
+      <h2>二、扣完款或刚续费，账号还显示 Free 怎么查</h2>
+      <p>只要账号还能正常登进去，显示免费版大多不算封号，按下面三步顺着核对一遍。</p>
       <ol>
-        <li><strong>核对当前登录的邮箱</strong>：很多人手机端和网页端不小心用第三方快捷登录建了两个同名不同源的号，退出后核对实际充值的那一个邮箱。</li>
-        <li><strong>核对工作区切换</strong>：点击页面头像/空间切换按钮，确认是不是切到了个人免费空间或已过期的旧工作区。</li>
-        <li><strong>核对原扣款渠道的账单状态</strong>：看清扣款走的是网页端、苹果 App Store 还是谷歌商店，查订单是否处于待结算或自动退款状态。</li>
+        <li><strong>核对登录邮箱</strong>。不少人网页端用邮箱密码登，手机端随手点了 Google 或 Apple 快捷登录，不小心建出两个号。退出后确认一下是不是登进了实际充值的那个邮箱。</li>
+        <li><strong>核对工作区切换</strong>。点页面头像或左上角空间菜单，看有没有切到了个人免费空间，或者切到了已经过期的旧团队空间。</li>
+        <li><strong>核对原扣款渠道账单</strong>。确认当初扣款走的是网页端、苹果 App Store 还是谷歌商店，看订单是不是还在待结算状态，或者已经被自动退款。</li>
       </ol>
-      <div class="callout">
-        <strong>千万别慌着重复付款！</strong>OpenAI 官方明确提醒，在苹果端、安卓端与网页端跨渠道重新订阅会导致重复扣费。如果连账号都登不上去，再截图保留具体报错提示与官方邮件通知，按原购买渠道售后处理。
+      <div class="note-box">
+        没核对清楚前不要着急重新付费。OpenAI 官方明确提醒，在苹果端、安卓端和网页端跨渠道重复订阅会产生双倍扣费。如果账号本身已经登不上去，截下报错页面和官方邮件，按原购买渠道走售后。
       </div>
 
-      <h2>三、微信内打开小店跳不出支付怎么办？</h2>
-      <p>链动小铺支持支付宝与微信正规通道收款，但在微信内置浏览器直接打开链接时偶发调不起支付弹窗。遇到该情况只需点击微信右上角 <strong>「…」→「在默认浏览器打开」</strong>，即可顺畅完成付款和自动发卡。</p>
+      <h2>三、微信里打不开支付页面怎么处理</h2>
+      <p>链动小铺支持支付宝和微信支付，但在微信内置浏览器里直接点链接，偶尔会跳不出支付弹窗。点微信右上角菜单选“在默认浏览器打开”，就能正常完成付款和自动发卡。</p>
 
-      <div class="cta-box">
-        <h3>还有登不上或报错拿不准？直接找人工客服</h3>
-        <p>漫雪AI源头人工客服 QQ：528813706（每日 09:00～24:00），售后福利 QQ群：1131014972。截图求助前记得遮挡密码和 2FA 密钥。</p>
-        <div class="cta-actions">
-          <a class="btn btn-green" href="https://wzyp.cn/item/b8x8s5" target="_blank" rel="noopener noreferrer">打开小店免费图文教程 →</a>
-          <button type="button" class="btn btn-light" onclick="copyTxt('1131014972','已复制售后福利 QQ群：1131014972')">复制 QQ群：1131014972</button>
-          <a class="btn btn-light" href="https://2fa.fun/" target="_blank" rel="noopener noreferrer">打开 2fa.fun 取码</a>
-        </div>
+      <div class="postscript">
+        <p>还有登不上或者报错看不明白的地方，可以带脱敏截图联系客服 QQ <button type="button" class="copy-inline" onclick="copyTxt('528813706','已复制客服 QQ 528813706')">528813706</button>（每天 09:00～24:00）或在 QQ 群 <button type="button" class="copy-inline" onclick="copyTxt('1131014972','已复制 QQ 群 1131014972')">1131014972</button> 里问，发图前记得挡住密码和 2FA 密钥。</p>
       </div>
     </article>
 
     <section class="related">
-      <a class="rel-card" href="./chatgpt-plus-recharge.html">
-        <strong>ChatGPT Plus 四档开通与充值避坑 →</strong>
-        <span>体验号、半价通道、双保与本号直充怎么挑</span>
-      </a>
-      <a class="rel-card" href="./index.html">
-        <strong>回到首页：主要品类起步价 &amp; 3% 通道费计算器 →</strong>
-        <span>查看漫雪AI源头主要品类介绍与 3 步选型自测</span>
-      </a>
+      <h2>其他记录</h2>
+      <ul>
+        <li><a href="./chatgpt-plus-recharge.html">没有外币卡时，ChatGPT Plus 几种开通方式的差别</a></li>
+        <li><a href="./gemini-pro-antigravity.html">Google Antigravity 报错排查与 Gemini 套餐区别</a></li>
+        <li><a href="./index.html">返回首页目录与 3% 通道费计算</a></li>
+      </ul>
     </section>
   </main>
 
   <footer class="wrap">
-    漫雪AI源头（wzyp.cn/shop/manxueai）· 漫雪AI笔记 ｜ 客服 QQ：528813706 ｜ 售后福利 QQ群：1131014972 ｜ 实时价格与库存以小店前台为准
+    漫雪AI笔记 · <a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">漫雪AI源头</a> ｜ 客服 QQ 528813706 ｜ 交流售后群 1131014972
   </footer>
   <div class="toast" id="toast"></div>
   <script>
     function copyTxt(t, m) {
       var el = document.getElementById('toast');
       var show = function (s) { el.textContent = s; el.classList.add('show'); setTimeout(function () { el.classList.remove('show'); }, 2000); };
-      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(function () { show(m); }).catch(function () { show('请手动复制：' + t); }); }
-      else { show('请手动复制：' + t); }
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(function () { show(m); }).catch(function () { show('请手动复制 ' + t); }); }
+      else { show('请手动复制 ' + t); }
     }
   </script>
 </body>
