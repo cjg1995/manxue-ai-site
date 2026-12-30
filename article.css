@@ -161,7 +161,7 @@ code {
 table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 13.8px;
+  font-size: 14px;
   background: var(--surface);
 }
 th, td {
@@ -275,3 +275,45 @@ footer {
   article { padding: 24px 20px; }
   .related ul { grid-template-columns: 1fr; }
 }
+
+html { scroll-padding-top: 84px; }
+article, .crumb, .related a { overflow-wrap: anywhere; }
+.article-tag span { margin: 0 5px; }
+article table td { overflow-wrap: anywhere; }
+.article-tag time, .crumb, .crumb a { color: #60676a; }
+article p a, article li a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--accent-border); }
+article a:hover { text-decoration-color: currentColor; }
+article h3 { font-size: 16px; }
+article li::marker { color: var(--accent); font-weight: 600; }
+article .table-wrap { background: white; }
+caption { color: var(--ink-2); padding: 8px 12px; text-align: left; font-size: 13px; }
+article th { white-space: normal; }
+article td:first-child { min-width: 6.8em; color: var(--ink); font-weight: 500; }
+.sources { border-top: 1px solid var(--border); margin-top: 26px; padding-top: 2px; }
+.sources h2 { font-size: 15px; }
+.sources ul { font-size: 14px; }
+.sources li { margin-bottom: 2px; }
+footer.wrap { margin-top: 24px; padding: 18px 20px 42px; display: flex; justify-content: space-between; gap: 12px; }
+.hours { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 16px; border-radius: 10px; background: var(--accent-soft); margin: 12px 0; }
+.hours label { min-width: 0; font-size: 14px; }
+.hours input { font: 16px var(--mono); width: 100%; padding: 10px; margin-top: 4px; border: 1px solid var(--accent-border); border-radius: 6px; }
+.hours output { grid-column: 1 / -1; color: var(--accent); font-size: 19px; font-weight: 600; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media(max-width: 560px) {
+  .nav a:nth-child(2) { display: none; }
+  .wrap { padding-inline: 12px; }
+  .topbar-in { gap: 6px; }
+  .nav { gap: 10px; font-size: 13px; }
+  article { padding: 20px 16px; }
+  article h1 { font-size: 22px; }
+  th, td { padding: 9px 7px; }
+  .hours { padding: 12px; }
+  .table-wrap { overflow-wrap: anywhere; }
+  code { white-space: normal; }
+  .toast { width: max-content; max-width: 90vw; }
+  .hours label { font-size: 13px; }
+  .hours output { font-size: 17px; }
+  .related ul { gap: 6px; }
+  .related a { font-size: 14px; }
+}
+@media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

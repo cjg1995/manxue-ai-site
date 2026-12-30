@@ -1,57 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>4 段式卡密 2FA 登录步骤与扣款仍显示免费版排查｜漫雪AI笔记</title>
-  <meta name="description" content="拿到邮箱、密码和 2FA 密钥后怎么一步步登录，解释 6 位动态码与验证器密钥的区别，以及 ChatGPT Plus 扣款后仍显示免费版的三步核对顺序。" />
-  <meta name="keywords" content="2FA 动态码怎么用,2FA 验证器密钥,4段式卡密登录教程,ChatGPT 扣款成功还是免费版,漫雪AI笔记" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChatGPT 2FA 验证码在哪里看？手机和电脑登录步骤｜漫雪AI笔记</title>
+  <meta name="description" content="ChatGPT 登录要填 6 位动态码时，怎么找到验证器？看懂四段式信息里的密钥与临时码，处理验证码过期、换手机和恢复登录。" />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://manxueai.top/2fa-login-and-free-fix.html" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="4 段式卡密 2FA 登录步骤与扣款仍显示免费版排查" />
   <meta property="og:url" content="https://manxueai.top/2fa-login-and-free-fix.html" />
+  <meta property="og:title" content="ChatGPT 2FA 验证码在哪里看？手机和电脑登录步骤｜漫雪AI笔记" />
+  <meta property="og:description" content="ChatGPT 登录要填 6 位动态码时，怎么找到验证器？看懂四段式信息里的密钥与临时码，处理验证码过期、换手机和恢复登录。" />
+  <link rel="icon" href="./favicon.ico" sizes="32x32" />
   <link rel="stylesheet" href="./article.css" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "漫雪AI笔记首页", "item": "https://manxueai.top/" },
-          { "@type": "ListItem", "position": 2, "name": "2FA 登录步骤与免费版排查", "item": "https://manxueai.top/2fa-login-and-free-fix.html" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "url": "https://manxueai.top/2fa-login-and-free-fix.html",
+      "headline": "ChatGPT 2FA 验证码在哪里看？手机和电脑登录步骤",
+      "description": "ChatGPT 登录要填 6 位动态码时，怎么找到验证器？看懂四段式信息里的密钥与临时码，处理验证码过期、换手机和恢复登录。",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-29",
+      "inLanguage": "zh-CN",
+      "mainEntityOfPage": "https://manxueai.top/2fa-login-and-free-fix.html",
+      "author": {
+        "@type": "Organization",
+        "name": "漫雪AI笔记",
+        "url": "https://manxueai.top/"
       },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "ChatGPT Plus 扣完款或刚续费仍显示 Free，算封号吗？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "能正常登进去但显示免费版，通常不算封号。先查是否登错邮箱、右上角有没有切错工作区，再核对原扣款渠道账单状态，核实清楚前不要在网页和手机端重复付款。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "6 位动态码和 2FA 验证器密钥有什么区别？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "6 位数字动态码每 30 秒刷新作废，只管这一次登录；验证器密钥是一串固定字符，贴到 2fa.fun 或 Authenticator 里随时能算出新的 6 位码，必须留底保存且不要发给别人。"
-            }
-          }
-        ]
-      }
-    ]
-  }
+      "citation": [
+        "https://help.openai.com/en/articles/7967234-managing-multi-factor-authentication-mfa",
+        "https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "漫雪AI笔记",
+          "item": "https://manxueai.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "2FA 动态码在哪里看？",
+          "item": "https://manxueai.top/2fa-login-and-free-fix.html"
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
   <header class="topbar">
     <div class="wrap topbar-in">
-      <a class="brand" href="./index.html">
+      <a href="./" class="brand">
         <span class="brand-mark" aria-hidden="true">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
             <path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/>
@@ -59,75 +68,45 @@
         </span>
         <span>漫雪AI笔记</span>
       </a>
-      <nav class="nav">
-        <a href="./index.html">首页</a>
-        <a href="./chatgpt-plus-recharge.html">Plus 说明</a>
-        <a href="./codex-phone-verify.html">Codex 验证</a>
-        <a href="./gemini-pro-antigravity.html">反重力与 Gemini</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="./#articles">全部笔记</a>
+        <a href="./#calculator">价格与计算器</a>
         <a class="nav-shop" href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">小店 ↗</a>
       </nav>
     </div>
   </header>
-
   <main class="wrap">
-    <div class="crumb"><a href="./index.html">首页</a> / 2FA 登录步骤与免费版排查</div>
+    <nav class="crumb" aria-label="当前位置"><a href="./">首页</a> / 2FA 动态码在哪里看？</nav>
     <article>
-      <p class="article-tag">基础操作 · 2FA 与账单排查</p>
-      <h1>4 段式卡密 2FA 登录步骤与扣款仍显示免费版排查</h1>
-      <p class="lead">
-        第一次拿到 <code>邮箱----密码----2FA密钥</code> 不知道怎么填，或者刚充完会员刷新还是显示 Free，按下面两段顺序排查，一般两分钟就能弄清原因。
-      </p>
-
-      <h2>一、4 段式卡密怎么用 2FA 登录</h2>
-      <ol>
-        <li><strong>先按分隔符拆字段</strong>。自动发出的卡密一般用 <code>----</code> 隔开，前两段是登录邮箱和密码，后面那串长字母数字组合是 2FA 验证器密钥，有的号还会附带收件邮箱网址或辅助信息。</li>
-        <li><strong>手输邮箱和密码登录</strong>。打开官方网页或客户端，手动输入邮箱和密码，不要点第三方快捷登录。</li>
-        <li><strong>实时算 6 位动态码</strong>。页面跳出双重验证输入框时，打开 <a href="https://2fa.fun/" target="_blank" rel="noopener noreferrer">2fa.fun</a>，或者用手机上的 Google Authenticator、Microsoft Authenticator，把 2FA 密钥贴进去，就能看到 6 位数字动态码，在 30 秒倒计时结束前填进登录页。</li>
-        <li><strong>把密钥留好底</strong>。6 位动态码过 30 秒就作废，以后换设备登录全靠那串固定字符的 2FA 密钥重新算，记在本地笔记里，不要发给陌生人。</li>
-      </ol>
-      <p>想对照截图一步步看，可以直接翻我挂在小店里的免费图文页 <a href="https://wzyp.cn/item/b8x8s5" target="_blank" rel="noopener noreferrer">wzyp.cn/item/b8x8s5</a>，不用下单就能打开。</p>
-
-      <h2>二、扣完款或刚续费，账号还显示 Free 怎么查</h2>
-      <p>只要账号还能正常登进去，显示免费版大多不算封号，按下面三步顺着核对一遍。</p>
-      <ol>
-        <li><strong>核对登录邮箱</strong>。不少人网页端用邮箱密码登，手机端随手点了 Google 或 Apple 快捷登录，不小心建出两个号。退出后确认一下是不是登进了实际充值的那个邮箱。</li>
-        <li><strong>核对工作区切换</strong>。点页面头像或左上角空间菜单，看有没有切到了个人免费空间，或者切到了已经过期的旧团队空间。</li>
-        <li><strong>核对原扣款渠道账单</strong>。确认当初扣款走的是网页端、苹果 App Store 还是谷歌商店，看订单是不是还在待结算状态，或者已经被自动退款。</li>
-      </ol>
-      <div class="note-box">
-        没核对清楚前不要着急重新付费。OpenAI 官方明确提醒，在苹果端、安卓端和网页端跨渠道重复订阅会产生双倍扣费。如果账号本身已经登不上去，截下报错页面和官方邮件，按原购买渠道走售后。
-      </div>
-
-      <h2>三、微信里打不开支付页面怎么处理</h2>
-      <p>链动小铺支持支付宝和微信支付，但在微信内置浏览器里直接点链接，偶尔会跳不出支付弹窗。点微信右上角菜单选“在默认浏览器打开”，就能正常完成付款和自动发卡。</p>
-
+      <div class="article-tag">ChatGPT <span>·</span> <time datetime="2026-12-29">2026 年 12 月 29 日更新</time></div>
+      <h1>ChatGPT 2FA 验证码在哪里看？手机和电脑登录步骤</h1>
+      <p class="lead">电脑上提示输入验证器代码，去当初绑定的手机或密码管理器里找 OpenAI 那一项。登录框要填的是当前显示的短数字，别把保存的长串密钥填进去。</p>
+      <h2 id="code">用手机上的验证器登录电脑</h2>
+      <ol><li>在电脑打开 <a href="https://chatgpt.com/">ChatGPT</a>，使用之前的登录方式。如果页面要求查看邮件或短信，先按它指定的渠道收码。</li>
+      <li>页面写着 <code>Authenticator app</code> 时，在手机上打开当初绑定的验证器。找标着 OpenAI 或 ChatGPT 的条目，再核对下面的邮箱。</li>
+      <li>把当前 6 位动态码填入电脑的登录框。若倒计时快结束，等下一组数字出现再填。手机上登录同理，切回应用后确认仍在刚才的页面。</li></ol>
+      <h2 id="secret">四段式信息里，哪一段是 2FA？</h2>
+      <p>分隔符只负责把内容分开，各处的排列顺序可能不同。按原说明辨认邮箱、密码、验证器密钥和辅助信息。密钥能持续生成新码，和临时验证码用途不同。</p>
+      <p>给自己账号设置验证器时，在 ChatGPT 设置的安全选项中启用多因素验证，用自己的验证器扫描页面二维码，再输入它生成的动态码进行确认。不要把二维码、密钥或整段登录资料贴进聊天、公开群或来历不明的取码页。</p>
+      <h2 id="lost">换了手机，原来的码找不到了</h2>
+      <p>检查旧手机和自己使用的密码管理器。若登录页可选“尝试其他方式”，使用之前已经启用的另一种验证方式。所有已设方式都无法使用时，向 <a href="https://help.openai.com/">OpenAI 支持</a>咨询账号恢复资格。</p>
+      <p>能登录但会员变成 Free，接着看<a href="./chatgpt-plus-still-free.html">扣款后的订阅核对步骤</a>。如果是 Codex 单独弹出手机号验证，<a href="./codex-phone-verify.html">短信验证走另一个流程</a>。</p>
+      <aside class="sources" aria-label="官方资料">
+        <h2>官方资料</h2>
+        <ul><li><a href="https://help.openai.com/en/articles/7967234-managing-multi-factor-authentication-mfa" target="_blank" rel="noopener noreferrer">OpenAI 多因素身份验证与恢复 ↗</a></li><li><a href="https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like" target="_blank" rel="noopener noreferrer">OpenAI 手机验证流程和支持的号码 ↗</a></li></ul>
+      </aside>
       <div class="postscript">
-        <p>还有登不上或者报错看不明白的地方，可以带脱敏截图联系客服 QQ <button type="button" class="copy-inline" onclick="copyTxt('528813706','已复制客服 QQ 528813706')">528813706</button>（每天 09:00～24:00）或在 QQ 群 <button type="button" class="copy-inline" onclick="copyTxt('1131014972','已复制 QQ 群 1131014972')">1131014972</button> 里问，发图前记得挡住密码和 2FA 密钥。</p>
+        <p>需要核对店铺订单或订阅说明，可以去<a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">漫雪AI源头小店 ↗</a>。订单售后请加 QQ 群 <button type="button" class="copy-inline" onclick="copyText('1131014972', '已复制 QQ 群 1131014972')">1131014972</button>。</p>
       </div>
     </article>
-
     <section class="related">
-      <h2>其他记录</h2>
-      <ul>
-        <li><a href="./chatgpt-plus-recharge.html">没有外币卡时，ChatGPT Plus 几种开通方式的差别</a></li>
-        <li><a href="./gemini-pro-antigravity.html">Google Antigravity 报错排查与 Gemini 套餐区别</a></li>
-        <li><a href="./index.html">返回首页目录与 3% 通道费计算</a></li>
-      </ul>
+      <h2>相关笔记</h2>
+      <ul><li><a href="./chatgpt-plus-still-free.html">扣款后仍显示 Free 怎么查？</a></li><li><a href="./codex-phone-verify.html">手机号验证与短信收不到</a></li><li><a href="./chatgpt-plus-recharge.html">Plus 开通和续费怎么选？</a></li></ul>
     </section>
   </main>
-
-  <footer class="wrap">
-    漫雪AI笔记 · <a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">漫雪AI源头</a> ｜ 客服 QQ 528813706 ｜ 交流售后群 1131014972
-  </footer>
-  <div class="toast" id="toast"></div>
-  <script>
-    function copyTxt(t, m) {
-      var el = document.getElementById('toast');
-      var show = function (s) { el.textContent = s; el.classList.add('show'); setTimeout(function () { el.classList.remove('show'); }, 2000); };
-      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(function () { show(m); }).catch(function () { show('请手动复制 ' + t); }); }
-      else { show('请手动复制 ' + t); }
-    }
-  </script>
+  <footer class="wrap"><a href="./#articles">← 返回全部笔记</a> <a href="./#selector">按使用习惯选套餐 →</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./article.js" defer></script>
   <script src="./analytics.js" defer></script>
 </body>
 </html>

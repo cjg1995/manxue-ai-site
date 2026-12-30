@@ -3,76 +3,110 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>漫雪AI笔记｜排障备忘、订阅规则与小店目录</title>
-  <meta name="description" content="漫雪AI笔记与漫雪AI源头小店的固定说明页。整理了 Google Antigravity 报错排查、ChatGPT Plus 与 Codex 订阅规则、2FA 登录步骤、小店主要品类起步价以及 3% 平台通道费计算工具。" />
-  <meta name="keywords" content="漫雪AI笔记,漫雪AI源头,Google Antigravity 报错,ChatGPT Plus 充值,Codex 手机号验证,Gemini Pro 直充,2FA 教程" />
+  <title>漫雪AI笔记｜Codex 额度与验证、ChatGPT Plus 订阅、Antigravity 登录排障</title>
+  <meta name="description" content="查 Codex 额度重置时间、手机号验证、ChatGPT Plus 扣款后仍显示 Free、2FA 登录、Antigravity 403 和 Gemini 套餐区别。附漫雪AI源头小店目录和通道费计算器。" />
   <meta name="robots" content="index,follow" />
   <meta name="baidu-site-verification" content="codeva-vu76yvvQag" />
   <meta name="google-site-verification" content="IPoXHg3oBgr7uSS4osJNgGY8KIPSCSNNaehvkLE833U" />
   <link rel="canonical" href="https://manxueai.top/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://manxueai.top/" />
-  <meta property="og:title" content="漫雪AI笔记｜排障备忘与小店目录" />
-  <meta property="og:description" content="常用排障笔记、小店主要品类与大致起步价、3% 平台通道费计算工具。" />
+  <meta property="og:title" content="漫雪AI笔记｜Codex 额度与验证、ChatGPT Plus 订阅、Antigravity 登录排障" />
+  <meta property="og:description" content="查 Codex 额度重置时间、手机号验证、ChatGPT Plus 扣款后仍显示 Free、2FA 登录、Antigravity 403 和 Gemini 套餐区别。附漫雪AI源头小店目录和通道费计算器。" />
+  <link rel="icon" href="./favicon.ico" sizes="32x32" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "name": "漫雪AI笔记",
-        "url": "https://manxueai.top/"
-      },
-      {
-        "@type": "Organization",
-        "name": "漫雪AI源头",
-        "alternateName": ["漫雪AI笔记", "漫雪AI"],
-        "url": "https://wzyp.cn/shop/manxueai",
-        "sameAs": [
-          "https://wzyp.cn/shop/manxueai",
-          "https://space.bilibili.com/591832801"
-        ],
-        "description": "漫雪AI笔记（B站与知乎内容号）与漫雪AI源头（链动小铺自营小店）由同一人打理，售后统一使用客服 QQ 528813706 与交流售后群 1131014972。"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "漫雪AI笔记和漫雪AI源头是什么关系？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "两个名字都是我自己在打理。漫雪AI笔记在 B 站和知乎发排障与使用笔记，漫雪AI源头是链动小铺上的自营小店（wzyp.cn/shop/manxueai），走 24 小时自动发货。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "为什么链动小铺实付比标价多 3%？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "小店使用平台聚合支付代收，3% 是平台收的支付通道费，当前设置为买家承担，下单结算页会直接列出具体金额。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Gemini 纯网页体验成品号为什么用不了 Antigravity 反重力？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "偶尔上架的纯网页体验成品号只供网页端短时使用，不包含 Antigravity 权限。要用反重力并且保留自己原有谷歌账号，需要看 iOS 本号直充 Pro，实时价格和库存以小店前台为准。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "有使用或订单问题怎么联系？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "统一通过 QQ 联系，不加个人微信。客服 QQ 528813706（每天 09:00 至 24:00 在线），交流与售后 QQ 群 1131014972。"
-            }
-          }
-        ]
-      }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "漫雪AI笔记",
+      "url": "https://manxueai.top/",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "漫雪AI源头",
+      "alternateName": [
+        "漫雪AI笔记",
+        "漫雪AI"
+      ],
+      "url": "https://manxueai.top/",
+      "sameAs": [
+        "https://wzyp.cn/shop/manxueai",
+        "https://space.bilibili.com/591832801",
+        "https://www.zhihu.com/people/chen-jia-geng-56"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "按问题找笔记",
+      "numberOfItems": 10,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://manxueai.top/codex-usage-limits.html",
+          "name": "Codex 额度多久重置？查看剩余用量、5 小时限制和每周上限"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://manxueai.top/codex-phone-verify.html",
+          "name": "Codex 手机号验证怎么解决？收不到验证码时先查这几项"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://manxueai.top/codex-chatgpt-shared-usage.html",
+          "name": "ChatGPT 和 Codex 共享额度吗？哪些操作会影响编程用量"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://manxueai.top/codex-plus-vs-pro.html",
+          "name": "Codex 额度用完了怎么办？Plus 升 Pro 值不值"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://manxueai.top/gemini-pro-antigravity.html",
+          "name": "Antigravity 登录不跳转怎么办？网页成功，客户端一直转圈"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://manxueai.top/antigravity-403.html",
+          "name": "Antigravity 403 怎么办？账号不符合条件和反复验证怎么查"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "url": "https://manxueai.top/gemini-pro-vs-ultra.html",
+          "name": "Gemini Pro 和 Ultra 有什么区别？按写代码、长文档和用量选套餐"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "url": "https://manxueai.top/chatgpt-plus-recharge.html",
+          "name": "ChatGPT Plus 怎么充值更划算？原号订阅、独享号和拼车的区别"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "url": "https://manxueai.top/chatgpt-plus-still-free.html",
+          "name": "ChatGPT Plus 已扣款还显示 Free？核对账号、账单和恢复购买"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "url": "https://manxueai.top/2fa-login-and-free-fix.html",
+          "name": "ChatGPT 2FA 验证码在哪里看？手机和电脑登录步骤"
+        }
+      ]
+    }
+  ]
+}
   </script>
   <style>
     :root {
@@ -81,7 +115,7 @@
       --subtle: #f3f2ed;
       --ink: #1c1d1f;
       --ink-2: #484c54;
-      --ink-3: #787d86;
+      --ink-3: #626970;
       --border: #e6e4dd;
       --border-strong: #d3d0c7;
       --accent: #1f5f5b;
@@ -283,51 +317,39 @@
       color: var(--ink-3);
     }
 
-    /* 2x2 Minimal Note Grid */
-    .note-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
+    /* 按问题找笔记 */
+    .topics { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0 24px; }
+    .topic { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px; padding: 14px 0; }
+    .topic + .topic { border-top: 1px solid var(--border); }
+    .topic h3 { margin: 8px 0 0; font-size: 16px; line-height: 1.65; color: var(--accent); }
+    .topic small { display: block; font-weight: 400; color: var(--ink-3); font-size: 12px; }
+    .topic .note-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 14.5px; text-decoration: none; color: var(--ink); padding: 10px 8px; border-radius: 6px; line-height: 1.6; }
+    .topic .note-card span:last-child { color: var(--accent); font-size: 17px; line-height: 1; }
+    .note-card:hover, .note-card:focus-visible { background: var(--accent-soft); color: var(--accent); }
+    .find { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 9px; border: 1px solid var(--border-strong); background: white; margin-bottom: 14px; color: var(--accent); }
+    .find input { min-width: 0; flex: 1; color: var(--ink); font: inherit; font-size: 16px; border: none; outline: none; background: transparent; }
+    .find svg { flex-shrink: 0; }
+    .find:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+    .reset-notes { border: 0; font: inherit; background: none; color: var(--accent); cursor: pointer; }
+    .empty-results { padding: 16px 0; margin: 0; }
+    [hidden] { display: none !important; }
+    html { scroll-padding-top: 78px; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    @media (max-width: 680px) {
+      .topics { padding: 0 15px; }
+      .topic { display: block; padding: 12px 0; }
+      .topic h3 { margin-top: 0; padding: 2px 4px 4px; }
+      .topic small { display: inline; margin-left: 10px; }
+      .topic .note-card { padding: 11px 4px; }
+      .nav-links a:not(:first-child):not(.nav-shop) { display: none; }
+      .topbar-inner { gap: 6px; }
+      .container { padding-inline: 12px; }
+      .find input { font-size: 16px; }
+      .calc-row, .calc-summary { flex-wrap: wrap; }
+      .sec-head { flex-wrap: wrap; }
+      .action-row .action-link { padding: 7px 10px; }
     }
-    .note-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 18px 20px;
-      text-decoration: none !important;
-      box-shadow: 0 1px 2px rgba(24, 24, 27, 0.025);
-      transition: border-color 0.15s ease;
-    }
-    .note-card:hover { border-color: var(--accent-border); }
-    .note-kicker {
-      font-size: 12px;
-      color: var(--ink-3);
-      margin-bottom: 6px;
-    }
-    .note-card strong {
-      display: block;
-      font-size: 15px;
-      font-weight: 600;
-      line-height: 1.42;
-      color: var(--ink);
-      margin-bottom: 6px;
-    }
-    .note-card:hover strong { color: var(--accent); }
-    .note-card p {
-      margin: 0;
-      font-size: 13.5px;
-      line-height: 1.65;
-      color: var(--ink-2);
-    }
-    .note-foot-arrow {
-      margin-top: 12px;
-      font-size: 12.8px;
-      color: var(--ink-3);
-    }
-    .note-card:hover .note-foot-arrow { color: var(--accent); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
     /* Panel */
     .panel {
@@ -640,8 +662,26 @@
       .nav-links { gap: 12px; }
       .intro-card { padding: 22px 20px; }
       .panel { padding: 16px; }
-      .note-grid, .two-col { grid-template-columns: 1fr; }
+      .two-col { grid-template-columns: 1fr; }
       .filter-label { width: 100%; }
+    }
+    @media (max-width: 560px) {
+      #calculator .table-wrap { border: 0; }
+      #calculator table, #calculator tbody { display: block; }
+      #calculator thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+      #calculator tr { display: grid; grid-template-columns: 1fr; padding: 12px 0; gap: 3px; }
+      #calculator tr:first-child { padding-top: 0; }
+      #calculator tr + tr { border-top: 1px solid var(--border); }
+      #calculator td { display: block; padding: 0; border: 0; overflow-wrap: anywhere; white-space: normal; }
+      #calculator td:first-child { font-size: 15px; }
+      #calculator td:last-child { color: var(--ink-2); }
+      .price-input { font-size: 16px; }
+      .calc-summary { gap: 4px 12px; }
+      .intro-card { padding: 18px 16px; }
+      .intro-card p.desc { font-size: 14px; }
+      .contact-bar { font-size: 12.5px; }
+      .toast { width: max-content; max-width: 90vw; }
+      .topbar-inner { justify-content: space-between; }
     }
   </style>
 </head>
@@ -670,76 +710,54 @@
   <main id="top" class="container">
     <div class="intro-wrap">
       <div class="intro-card">
-        <p class="intro-kicker">B 站 / 知乎「漫雪AI笔记」 · 自营小店「漫雪AI源头」</p>
-        <h1>AI 工具排障备忘与小店目录</h1>
-        <p class="desc">
-          平时在 B 站和知乎写工具排障和订阅规则，时间久了帖子不好翻，就把常用的排查步骤、官方文档入口留在这里当固定目录。我自己顺带在链动小铺打理一家小店，下面也会把常驻品类和大概起步价写清楚，有需要可以自己看。
-        </p>
-
+        <p class="intro-kicker">漫雪AI笔记 · 工具使用与订阅</p>
+        <h1>Codex 额度查询与 AI 工具排障笔记</h1>
+        <p class="desc">想查 Codex 什么时候恢复，或是 Plus 已扣款却还显示 Free？搜一下屏幕上的提示，按步骤排查。往下翻还有我经营的漫雪AI源头小店和价格表。</p>
+        <label class="find" hidden>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+          <input id="find-note" type="search" placeholder="搜笔记，例如额度、403、2FA" aria-label="搜索排障笔记" autocomplete="off" aria-controls="notes" />
+        </label>
         <div class="action-row">
-          <a class="action-link primary" href="./gemini-pro-antigravity.html#antigravity-fix">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-            反重力 4 类报错排查
-          </a>
-          <a class="action-link" href="./2fa-login-and-free-fix.html">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-            2FA 与免费版排查
-          </a>
-          <a class="action-link" href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-            漫雪AI源头小店 ↗
-          </a>
+          <a class="action-link primary" href="./codex-usage-limits.html">Codex 额度查询</a>
+          <a class="action-link" href="./gemini-pro-antigravity.html#antigravity-fix">反重力登录排查</a>
+          <a class="action-link" href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">漫雪AI源头小店 ↗</a>
         </div>
-
-        <div class="contact-bar">
-          <span>客服 QQ <button type="button" class="copy-inline" onclick="copyText('528813706', '已复制客服 QQ 528813706')">528813706</button>（09:00～24:00）</span>
-          <span>交流与售后群 <button type="button" class="copy-inline" onclick="copyText('1131014972', '已复制 QQ 群 1131014972')">1131014972</button>（点号码可复制，不加个人微信）</span>
-        </div>
+        <div class="contact-bar"><span>售后福利 QQ 群 <button type="button" class="copy-inline" onclick="copyText('1131014972', '已复制 QQ 群 1131014972')">1131014972</button>（点群号复制）</span></div>
       </div>
     </div>
-
     <section id="articles">
       <div class="sec-head">
-        <h2>排障与规则笔记</h2>
-        <span class="sec-meta">不买东西也可以直接对着排</span>
+        <h2>按问题找笔记</h2>
+        <span id="note-count" class="sec-meta" role="status">共 10 篇</span>
+        <button type="button" id="reset-notes" class="reset-notes" hidden>清除搜索</button>
       </div>
-
-      <div class="note-grid">
-        <a class="note-card" href="./gemini-pro-antigravity.html">
+      <div id="notes" class="topics">
+        <div class="topic">
+          <h3>Codex<small>用量与验证</small></h3>
           <div>
-            <div class="note-kicker">排障 · Google Antigravity / Gemini</div>
-            <strong>Antigravity 报错排查与 Gemini 套餐区别</strong>
-            <p>登录转圈、验证循环、403 地区资格和圆环余量误读的排查顺序，附 4 个官方核查入口，以及 Pro 和 Ultra 的额度与计费限制。</p>
+            <a class="note-card" href="./codex-usage-limits.html" data-find="codex额度查询 剩余 次数 什么时候刷新 限制 用量 重置时间 quota reset 用完了"><span>Codex 额度多久重置？5 小时和每周上限怎么看</span><span aria-hidden="true">→</span></a>
+            <a class="note-card" href="./codex-phone-verify.html" data-find="codex手机验证 收不到验证码 验证码 取码 登录 失败 区号 verify your phone number whatsapp 短信"><span>Codex 手机号验证怎么解决？短信收不到怎么办？</span><span aria-hidden="true">→</span></a>
+            <a class="note-card" href="./codex-chatgpt-shared-usage.html" data-find="Codex和ChatGPT额度合并 共用 限额 会员 共享 语音 instant API"><span>ChatGPT 和 Codex 共享额度吗？哪些操作会扣用量？</span><span aria-hidden="true">→</span></a>
+            <a class="note-card" href="./codex-plus-vs-pro.html" data-find="codex额度不够 升级 工时 计算器 价格 pro100 pro200"><span>Codex 额度用完了怎么办？Plus 升 Pro 值不值？</span><span aria-hidden="true">→</span></a>
           </div>
-          <span class="note-foot-arrow">查看笔记 →</span>
-        </a>
-
-        <a class="note-card" href="./chatgpt-plus-recharge.html">
+        </div>
+        <div class="topic">
+          <h3>Google<small>反重力与 Gemini</small></h3>
           <div>
-            <div class="note-kicker">订阅 · ChatGPT Plus</div>
-            <strong>没有外币卡时，ChatGPT Plus 几种开通方式的差别</strong>
-            <p>对比短期独享号、官方半价通道、30 天双质保月卡和免密本号直充，写清楚各自适合谁、售后差在哪。</p>
+            <a class="note-card" href="./gemini-pro-antigravity.html" data-find="谷歌反重力 谷歌 未响应 登录不上 不跳转 回调 没反应 登录失败 sign-in failed authorization code"><span>Antigravity 网页登录成功，客户端一直转圈怎么办？</span><span aria-hidden="true">→</span></a>
+            <a class="note-card" href="./antigravity-403.html" data-find="谷歌反重力 资格 地区 账号不可用 验证循环 年龄 account not eligible location_not_eligible"><span>Antigravity 报 403，账号不符合条件怎么查？</span><span aria-hidden="true">→</span></a>
+            <a class="note-card" href="./gemini-pro-vs-ultra.html" data-find="谷歌 Gemini 订阅 套餐 会员 云盘 5x 写代码 反重力用量"><span>Gemini Pro 和 Ultra 有什么区别？</span><span aria-hidden="true">→</span></a>
           </div>
-          <span class="note-foot-arrow">查看笔记 →</span>
-        </a>
-
-        <a class="note-card" href="./codex-phone-verify.html">
+        </div>
+        <div class="topic">
+          <h3>ChatGPT<small>订阅与登录</small></h3>
           <div>
-            <div class="note-kicker">验证 · OpenAI Codex</div>
-            <strong>OpenAI Codex 手机验证与共享额度说明</strong>
-            <p>为什么免费号段收不到码、实卡验证怎么选、共享额度在哪看，以及 Plus 升 Pro 的大致工时门槛。</p>
+            <a class="note-card" href="./chatgpt-plus-recharge.html" data-find="chatgptplus怎么购买 续费 价格 划算 订阅 便宜 付费 原号 直充 半价 开通"><span>ChatGPT Plus 怎么充值？原号、独享和拼车怎么选？</span><span aria-hidden="true">→</span></a>
+            <a class="note-card" href="./chatgpt-plus-still-free.html" data-find="ChatGPT Plus 已扣款 充值后 免费版 显示 苹果 账单 扣钱 恢复购买 google play 续费没到账"><span>ChatGPT Plus 扣款后还显示 Free，怎么恢复？</span><span aria-hidden="true">→</span></a>
+            <a class="note-card" href="./2fa-login-and-free-fix.html" data-find="登录验证 验证器 MFA 双重验证 密钥 卡密 动态码 六位 6位 换手机"><span>ChatGPT 2FA 验证码在哪里看？</span><span aria-hidden="true">→</span></a>
           </div>
-          <span class="note-foot-arrow">查看笔记 →</span>
-        </a>
-
-        <a class="note-card" href="./2fa-login-and-free-fix.html">
-          <div>
-            <div class="note-kicker">基础 · 2FA 与账单</div>
-            <strong>4 段式卡密 2FA 登录步骤与扣款仍显示免费版排查</strong>
-            <p>验证器密钥和 6 位动态码怎么用，账号突然显示 Free 时怎么查，以及微信里打不开支付页面时的处理办法。</p>
-          </div>
-          <span class="note-foot-arrow">查看笔记 →</span>
-        </a>
+        </div>
+        <p class="empty-results" hidden>没有匹配的笔记。换个短词试试，比如“手机”或“额度”。</p>
       </div>
     </section>
 
@@ -763,8 +781,8 @@
             <tbody>
               <tr>
                 <td><strong>ChatGPT Plus 独享成品号</strong></td>
-                <td class="num">40+ 元起</td>
-                <td>单人独享，按售后时长分短保体验、老号和 1 天或 30 天双质保月卡</td>
+                <td class="num">30+ 元起</td>
+                <td>单人独享，按售后时长分 24 小时双保老号、7 天实卡双保和 30 天双质保月卡</td>
               </tr>
               <tr>
                 <td><strong>ChatGPT Plus / Pro 官方直充</strong></td>
@@ -774,27 +792,27 @@
               <tr>
                 <td><strong>Codex 实卡手机验证</strong></td>
                 <td class="num">几元起</td>
-                <td>实体卡号段自助取码（长效/单次规格以小店实时在售为准），收不到码可按商品页规则换号</td>
+                <td>20～30 天有效长效实卡号段自助取码，支持二次验证与首次绑定来码质保（具体规格以小店实时在售为准）</td>
               </tr>
               <tr>
                 <td><strong>Gemini Pro / Ultra（含反重力）</strong></td>
-                <td class="num">Pro 约 110 元起<br>Ultra 630+ 元起</td>
-                <td>iOS 免密本号直充，保 30 天订阅，带云空间与 Antigravity 额度；偶尔上架的纯网页成品不含反重力</td>
+                <td class="num">网页体验 50+ 元起<br>直充 Pro 约 110 元起<br>Ultra 630+ 元起</td>
+                <td>纯网页体验成品不含反重力权限；iOS 免密本号直充保 30 天订阅，带云空间与 Antigravity 额度（实时库存以小店前台为准）</td>
               </tr>
               <tr>
                 <td><strong>Gmail 邮箱与反重力号</strong></td>
-                <td class="num">9+ 元起</td>
-                <td>1～2 年老邮箱、新号与双端直登号，另备 20～30+ 元档反重力资格号与已过二验老号</td>
+                <td class="num">20+ 元起</td>
+                <td>高权精养反重力资格号（72H 登录包换）、双端高稳直登号（24H 退换），以及 30+ 元档已过二验带 RT 的 2～4 年老号（24H 首登保障）</td>
               </tr>
               <tr>
                 <td><strong>Claude 相关</strong></td>
-                <td class="num">普号与验证 2 元起<br>认证 50+ 元起</td>
-                <td>Free 普号、实卡单次验证、多区自助订阅认证，以及约 150 元起 Pro 官方直充</td>
+                <td class="num">普号与验证 1～3 元级<br>订阅认证 130+ 元起</td>
+                <td>Free 纯净普号（72H 保首登及封号换 1 次）、实卡单次验证（未收自助换号、质保不来码），以及自助订阅认证</td>
               </tr>
               <tr>
                 <td><strong>Muse AI 独享号</strong></td>
                 <td class="num">6+ 元起</td>
-                <td>10 亿与 310 亿档位，支持换绑邮箱</td>
+                <td>10 亿耐活（72H 封号质保）与 310 亿绝版满额（24H 首登及异常封号质保），均支持换绑</td>
               </tr>
             </tbody>
           </table>
@@ -817,7 +835,7 @@
           <div class="calc-row">
             <label class="calc-input-wrap" for="priceInput">
               <span>标价（元）</span>
-              <input id="priceInput" class="price-input" type="number" min="0" step="0.1" value="100" />
+              <input inputmode="decimal" id="priceInput" class="price-input" type="number" min="0" step="0.01" value="100" />
             </label>
             <div class="calc-summary" aria-live="polite">
               <span>通道费 <span class="fee" id="feeAmount">¥3.00</span></span>
@@ -841,6 +859,8 @@
             <div class="opt-list" data-q="tool">
               <button type="button" class="opt-btn selected" data-val="plus">ChatGPT Plus / Codex</button>
               <button type="button" class="opt-btn" data-val="gemini">Gemini / Antigravity</button>
+              <button type="button" class="opt-btn" data-val="claude">Claude</button>
+              <button type="button" class="opt-btn" data-val="muse">Muse AI</button>
               <button type="button" class="opt-btn" data-val="heavy">重度 Pro / Ultra</button>
             </div>
           </div>
@@ -861,9 +881,9 @@
         </div>
 
         <div class="rec-panel" id="recPanel" aria-live="polite">
-          <p class="rec-title" id="recTitle">可以先看 Plus 已接马独享成品号（40+ 元起）</p>
-          <p id="recBody">代码和本地会话都留在自己电脑里，没必要花一百多去充老号。40+ 元档的已接马独享号或老号拿到手就能登 Codex，成本低一截。</p>
-          <p class="rec-warn" id="recWarn">短保成品一般只保 30 分钟或 1 小时首次登录，隔天异常不兜底。介意中途变动的话，切到“想稳用满一个月”再看。</p>
+          <p class="rec-title" id="recTitle">可以先看 Plus 已接马老号（24H 双保，30+ 元起）或实卡 7 天双保（40+ 元起）</p>
+          <p id="recBody">代码和本地会话都留在自己电脑里，没必要花一百多去充老号。30+ 元档的已接马老号（24H 双保）拿到手就能直登 Codex，预算略宽也可以看 40+ 元档实卡 7 天双保。</p>
+          <p class="rec-warn" id="recWarn">下单前请核对商品页的已接马/未接马标识与质保时长。需要整月保障，可切到“想稳用满一个月”。</p>
         </div>
       </div>
     </section>
@@ -878,7 +898,7 @@
         <div class="sub-card">
           <h3>三种售后说法的区别</h3>
           <ul class="scope-list">
-            <li><strong>保首登</strong>（30 分钟或 1 小时）只保证第一次能登进去且会员生效，后面出问题一般不赔，适合低价短期试水。</li>
+            <li><strong>保首登</strong>（30 分钟或 1 小时）只保证第一次能登进去且会员生效，后面出问题按商品页列出的保障范围处理，适合短期试用。</li>
             <li><strong>保订阅</strong>（常见 30 天）保的是会员权益本身不掉回免费版，一般用在免密本号直充和半价专充上。</li>
             <li><strong>双质保</strong>（保订阅加保封号）满月成品号认准这一档，买前看清出问题后是换新、修复还是按剩余天数退差。</li>
           </ul>
@@ -900,7 +920,7 @@
               <a href="https://2fa.fun/" target="_blank" rel="noopener noreferrer">
                 <div>
                   <strong>2fa.fun 在线取码工具</strong>
-                  <span>贴入验证器密钥算 6 位动态码，密钥别外发</span>
+                  <span>第三方工具。个人账号请优先使用自己的验证器</span>
                 </div>
                 <span class="ext">↗</span>
               </a>
@@ -926,19 +946,19 @@
       <div class="qa-card">
         <div class="qa-item">
           <h3>漫雪AI笔记和漫雪AI源头是什么关系？</h3>
-          <p>都是我一个人在打理。漫雪AI笔记在 B 站和知乎发排障与订阅记录，漫雪AI源头是我在链动小铺开的自营小店（<a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">wzyp.cn/shop/manxueai</a>）。这层关系直接写明，不装路人推荐。</p>
+          <p>都是我一个人在打理。漫雪AI笔记在 B 站和知乎发排障与订阅记录，漫雪AI源头是我在链动小铺开的自营小店（<a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">wzyp.cn/shop/manxueai</a>）。</p>
         </div>
         <div class="qa-item">
           <h3>为什么实付比标价多 3%？微信里跳不出支付怎么办？</h3>
-          <p>小店走链动小铺聚合支付代收，3% 是平台收的通道费，买家承担，结算页会明写。如果从微信里直接点开偶尔弹不出支付窗，点右上角选择“在默认浏览器打开”，就能正常用支付宝或微信付款。</p>
+          <p>小店走链动小铺聚合支付代收，3% 是平台收的通道费，买家承担，结算页会明写。微信里弹不出支付窗，可以点右上角选择“在默认浏览器打开”，再查看可用的支付方式。</p>
         </div>
         <div class="qa-item">
           <h3>扣完款或刚续费，账号还显示 Free 算封号吗？</h3>
-          <p>能登进去只是显示免费版，大多不算封号。先核对登没登错邮箱，再看右上角有没有切错工作区，最后查原扣款渠道的账单状态。没核实清楚前，别在网页和手机端重复付钱。</p>
+          <p>先确认邮箱和工作区，再按购买渠道<a href="./chatgpt-plus-still-free.html">核对账单与订阅</a>。暂时不用重复付款。</p>
         </div>
         <div class="qa-item">
           <h3>Gemini 纯网页成品和 iOS 本号直充 Pro 差在哪？</h3>
-          <p>偶尔上架的纯网页成品只能网页端短时用，不带 Google Antigravity 权限。本号直充 Pro 直接充回自己的谷歌账号，保 30 天订阅，网页高配和反重力额度都能用，只是按 Google One 规则，iOS 这类第三方账单后台不能额外加购 AI Credits 积分包。</p>
+          <p>纯网页体验商品按商品页说明使用。本号直充会充到自己的账号，Antigravity 还要单独满足<a href="./antigravity-403.html">账号使用条件</a>。想比较用量，可以看<a href="./gemini-pro-vs-ultra.html">Pro 和 Ultra 的区别</a>。</p>
         </div>
       </div>
     </section>
@@ -946,7 +966,7 @@
 
   <footer>
     <div class="container">
-      <p>漫雪AI笔记 · <a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">漫雪AI源头小店</a> ｜ 客服 QQ <button type="button" class="copy-inline" onclick="copyText('528813706', '已复制客服 QQ 528813706')">528813706</button>（09:00～24:00） ｜ 售后交流群 <button type="button" class="copy-inline" onclick="copyText('1131014972', '已复制 QQ 群 1131014972')">1131014972</button></p>
+      <p>漫雪AI笔记 · <a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">漫雪AI源头小店 ↗</a> ｜ 售后福利 QQ 群 <button type="button" class="copy-inline" onclick="copyText('1131014972', '已复制 QQ 群 1131014972')">1131014972</button></p>
       <p>本页不收集任何账号密码、2FA 密钥或会话信息。页面起步价只是品类参考，实时价格、规格与库存以小店前台及各服务商官方文档为准。</p>
     </div>
   </footer>
@@ -999,40 +1019,66 @@
         if (t === 'heavy') {
           if (h === 'cloud' || r === 'steady') {
             recTitle.textContent = '可以看 Pro100 / Pro200 官方直充（600+ 元起）或 Gemini Ultra 5x（630+ 元起）';
-            recBody.textContent = '高频写代码或跑长任务，划不划算主要看每月撞限额耽误了多少工时。重度跑 Codex 看 Pro 系列，重度用 Antigravity 和大云盘看 Gemini Ultra 5x。';
+            recBody.textContent = '高频写代码或跑长任务，划不划算主要看每月等额度恢复耽误了多少工时。重度跑 Codex 看 Pro 系列，重度用 Antigravity 和大云盘看 Gemini Ultra 5x。';
             recWarn.textContent = 'Pro100 只支持当前无有效订阅的账号直充；Pro200 与 Ultra 下单前先核对商品页里的兼容要求。';
           } else {
-            recTitle.textContent = '先别急着上高价档，用百元档跑满一周再说';
-            recBody.textContent = '偶尔撞限额就直接开五六百的套餐容易花冤枉钱。先拿 Plus 或 Gemini Pro 跑满一周，数清自己等刷新耽误了几个小时再决定要不要升。';
-            recWarn.textContent = 'OpenAI 的网页聊天和 Codex 现在共用额度池，可以在 Settings 的 Usage 页面观察消耗速度。';
+            recTitle.textContent = '先别急着上高价档，用百元档用一周再决定';
+            recBody.textContent = '偶尔撞限额就直接开五六百的套餐容易花冤枉钱。先用 Plus 或 Gemini Pro 跑一周，数清自己等刷新耽误了几个小时再决定要不要升。';
+            recWarn.textContent = '打开 ChatGPT 设置里的用量页，确认当前账号哪些操作与 Codex 共享额度。';
+          }
+          return;
+        }
+
+        if (t === 'claude') {
+          if (r === 'try') {
+            recTitle.textContent = '先试基础环境可以看 Free 纯净普号或实卡单次验证（1～3 元级）';
+            recBody.textContent = '自己已有号卡在手机验证时，用实卡单次自助验证（收不到码可一键释放换号、质保不来码）；想先领干净基础号测试环境，直接看 Free 纯净普号（72H 保首登及封号换 1 次）。';
+            recWarn.textContent = 'Claude 对网络环境和账号风控较敏感，操作前先确认干净环境，别在异常环境反复重试。';
+          } else {
+            recTitle.textContent = '绑卡订阅卡身份核验，看自助订阅认证（130+ 元起）';
+            recBody.textContent = '小店常备两档自助订阅认证：一档支持免费预检、失败自动退卡（130+ 元起），另一档为高稳自助上传核销、未过或秒封不收费（180+ 元起），按商品页步骤操作即可。';
+            recWarn.textContent = '下单前先看清商品页的入口说明与处理时间，确认自己符合订阅认证场景后再拍。';
+          }
+          return;
+        }
+
+        if (t === 'muse') {
+          if (r === 'try') {
+            recTitle.textContent = '日常体验或先试手，看 Muse AI 10 亿耐活独享号（6+ 元起）';
+            recBody.textContent = '独立取码、支持换绑，带 72 小时封号质保，低门槛就能完整体验。';
+            recWarn.textContent = '拿到手先按商品页说明及时登录验号，再根据自己需要决定是否换绑。';
+          } else {
+            recTitle.textContent = '高额度长期跑，直接看 Muse AI 310 亿绝版满额独享号（18+ 元起）';
+            recBody.textContent = '单人独享满额号，24 小时自动发货且支持换绑，带 24 小时首登及异常封号质保，适合高频生成用户。';
+            recWarn.textContent = '拍下后请尽快按商品页说明完成首登核对，妥善保存登录凭据。';
           }
           return;
         }
 
         if (t === 'gemini') {
           if (h === 'local' && r === 'try') {
-            recTitle.textContent = '轻度用先停在官方免费版；要跑反重力看 Gemini Pro 本号直充（约 110 元起）';
-            recBody.textContent = '平时只做日常问答、翻几段英文，官方免费版或 4.99 美元的 AI Plus 就够了。店里偶尔会上架纯网页成品，但只管网页端且不常驻。';
-            recWarn.textContent = '纯网页体验成品不含 Antigravity 权限。要跑反重力并且留住自己原有谷歌账号，需要走本号直充。';
+            recTitle.textContent = '纯网页体验看 50+ 元档成品；需要反重力底号看 20～30+ 元档反重力号';
+            recBody.textContent = '日常轻度问答免费版就够，只测网页端长文档可看 50+ 元档纯网页体验成品；如果原谷歌号进不去反重力，小店常备 20+ 元档资格号（72H 登录包换）与 30+ 元档已过二验带 RT 老号（24H 首登保障）。';
+            recWarn.textContent = '纯网页体验成品不含 Antigravity 权限；要高配额度并留住原号，请查看本号直充 Pro 的实时库存。';
           } else {
-            recTitle.textContent = '可以看 Gemini Pro iOS 本号直充（约 110 元起）';
-            recBody.textContent = '充入你自己的谷歌账号，保 30 天订阅，网页高配、云盘和 Antigravity 标准额度都能用上。自己原号能正常进反重力就不用另买邮箱。';
-            recWarn.textContent = '按 Google One 规则，iOS 这类第三方账单后台买不了额外的 AI Credits 积分包，下单前先了解清楚。';
+            recTitle.textContent = '可以看 Gemini Pro iOS 本号直充（约 110 元起，实时余量见小店）';
+            recBody.textContent = '充入你自己的谷歌账号，保 30 天订阅，含 5TB 云盘。要用 Antigravity，先确认你的账号符合使用条件。';
+            recWarn.textContent = '如直充通道临时缺货可进 QQ 群关注补货提醒；需要额外购买 AI Credits 时，先确认付款渠道是否支持。';
           }
           return;
         }
 
         if (h === 'cloud') {
           recTitle.textContent = '先查原号有没有官方半价弹窗，有资格走半价专充（60+ 元起），没有走常规直充（百元档）';
-          recBody.textContent = '舍不得原号聊天记录的话，走免密本号直充最省事，不用交密码，保 30 天订阅。先看账号里有没有半价活动，有资格能省几十块。';
+          recBody.textContent = '舍不得原号聊天记录的话，走免密本号直充最省事，不用交密码，常规直充保 30 天订阅。先看账号里有没有半价活动，有资格能省几十块。';
           recWarn.textContent = '扣款后如果页面仍显示免费版，先查登没登错邮箱和工作区，别在网页和手机端重复付款。';
         } else if (r === 'try') {
-          recTitle.textContent = '可以先看 Plus 已接马独享成品号（40+ 元起）';
-          recBody.textContent = '代码和本地会话都留在自己电脑里，没必要花一百多去充老号。40+ 元档的已接马独享号或老号拿到手就能登 Codex，成本低一截。';
-          recWarn.textContent = '短保成品一般只保 30 分钟或 1 小时首次登录，隔天异常不兜底。介意中途变动的话，切到“想稳用满一个月”再看。';
+          recTitle.textContent = '可以先看 Plus 已接马老号（24H 双保，30+ 元起）或实卡 7 天双保（40+ 元起）';
+          recBody.textContent = '代码和本地会话都留在自己电脑里，没必要花一百多去充老号。30+ 元档的已接马老号（24H 双保）拿到手就能直登 Codex，预算略宽也可以看 40+ 元档实卡 7 天双保。';
+          recWarn.textContent = '下单前请核对商品页的已接马/未接马标识与质保时长。需要整月保障，可切到“想稳用满一个月”。';
         } else {
-          recTitle.textContent = '可以看 Plus 30 天双质保月卡（70+ 元起）或官方半价组合（60+ 元起）';
-          recBody.textContent = '想稳用满月，30 天双质保独享成品同时保封号和订阅（跑 Codex 需另配几元起实卡验证）；半价资格号搭官方半价专充则保 30 天订阅。';
+          recTitle.textContent = '可以看 Plus 30 天双质保月卡（约 70 元起）或官方半价组合（60+ 元起）';
+          recBody.textContent = '想稳用满月，30 天双质保独享成品同时保封号和订阅（是否已完成手机验证请看商品页）；半价资格号搭官方半价专充则保 30 天订阅。';
           recWarn.textContent = '尽量避开多人拼车共享号。成品号和优惠资格都受服务商条款约束，重要资料记得留本地备份。';
         }
       }
@@ -1079,6 +1125,7 @@
       renderRecommendation();
     })();
   </script>
+  <script src="./notes.js" defer></script>
   <script src="./analytics.js" defer></script>
 </body>
 </html>

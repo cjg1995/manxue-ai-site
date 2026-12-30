@@ -1,57 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OpenAI Codex 手机验证与共享额度说明｜漫雪AI笔记</title>
-  <meta name="description" content="打开 OpenAI Codex 弹窗海外手机号验证怎么处理，解释免费接码号段为什么容易失败、实卡验证怎么选、ChatGPT 与 Codex 共享额度规则，以及 Plus 升级 Pro 的工时估算。" />
-  <meta name="keywords" content="Codex 手机号验证,OpenAI 手机验证,Codex 共享额度,ChatGPT Pro 值得升级吗,漫雪AI笔记" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Codex 手机号验证怎么解决？收不到验证码时先查这几项｜漫雪AI笔记</title>
+  <meta name="description" content="登录 Codex 提示 Verify your phone number，怎样辨别短信验证、WhatsApp 和验证器动态码？按页面提示检查号码、收件渠道和等待时间。" />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://manxueai.top/codex-phone-verify.html" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="OpenAI Codex 手机验证与共享额度说明" />
   <meta property="og:url" content="https://manxueai.top/codex-phone-verify.html" />
+  <meta property="og:title" content="Codex 手机号验证怎么解决？收不到验证码时先查这几项｜漫雪AI笔记" />
+  <meta property="og:description" content="登录 Codex 提示 Verify your phone number，怎样辨别短信验证、WhatsApp 和验证器动态码？按页面提示检查号码、收件渠道和等待时间。" />
+  <link rel="icon" href="./favicon.ico" sizes="32x32" />
   <link rel="stylesheet" href="./article.css" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "漫雪AI笔记首页", "item": "https://manxueai.top/" },
-          { "@type": "ListItem", "position": 2, "name": "Codex 手机验证与共享额度说明", "item": "https://manxueai.top/codex-phone-verify.html" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "url": "https://manxueai.top/codex-phone-verify.html",
+      "headline": "Codex 手机号验证怎么解决？收不到验证码时先查这几项",
+      "description": "登录 Codex 提示 Verify your phone number，怎样辨别短信验证、WhatsApp 和验证器动态码？按页面提示检查号码、收件渠道和等待时间。",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-29",
+      "inLanguage": "zh-CN",
+      "mainEntityOfPage": "https://manxueai.top/codex-phone-verify.html",
+      "author": {
+        "@type": "Organization",
+        "name": "漫雪AI笔记",
+        "url": "https://manxueai.top/"
       },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "已经开了 ChatGPT Plus，为什么登 Codex 还会弹手机号验证？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "OpenAI 对首次使用 Codex 或切换新设备、新网络环境有独立安全校验，和是否付费开通 Plus 无关，且不支持中国大陆 +86 号码和公开免费虚拟号段。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "自助实卡验证和已接马成品号怎么选？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "自己手里已有 Plus 账号，选几元起的自助实卡验证即可（在售规格以小店前台为准）；如果本来就没打算保留旧号记录，也可以直接看 40+ 元起的已接马 Plus 独享成品号。"
-            }
-          }
-        ]
-      }
-    ]
-  }
+      "citation": [
+        "https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like",
+        "https://help.openai.com/en/articles/7967234-managing-multi-factor-authentication-mfa"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "漫雪AI笔记",
+          "item": "https://manxueai.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "手机号验证与短信收不到",
+          "item": "https://manxueai.top/codex-phone-verify.html"
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
   <header class="topbar">
     <div class="wrap topbar-in">
-      <a class="brand" href="./index.html">
+      <a href="./" class="brand">
         <span class="brand-mark" aria-hidden="true">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
             <path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/>
@@ -59,124 +68,47 @@
         </span>
         <span>漫雪AI笔记</span>
       </a>
-      <nav class="nav">
-        <a href="./index.html">首页</a>
-        <a href="./chatgpt-plus-recharge.html">Plus 说明</a>
-        <a href="./gemini-pro-antigravity.html">反重力与 Gemini</a>
-        <a href="./2fa-login-and-free-fix.html">2FA 排障</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="./#articles">全部笔记</a>
+        <a href="./#calculator">价格与计算器</a>
         <a class="nav-shop" href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">小店 ↗</a>
       </nav>
     </div>
   </header>
-
   <main class="wrap">
-    <div class="crumb"><a href="./index.html">首页</a> / Codex 手机验证与共享额度说明</div>
+    <nav class="crumb" aria-label="当前位置"><a href="./">首页</a> / 手机号验证与短信收不到</nav>
     <article>
-      <p class="article-tag">验证与额度 · OpenAI Codex</p>
-      <h1>OpenAI Codex 手机验证与共享额度说明</h1>
-      <p class="lead">
-        刚开完 Plus 打开 Codex 却卡在 <code>Verify your phone number</code>，平时问这个的人不少。网上搜来的公开免费号码尽量别硬撞，收不到短信不说，连试几次还容易把账号风控拉起来。下面把验证方式、共享额度规则和 Pro 升级账本顺着记一遍。
-      </p>
-
-      <h2>一、免费接码站为什么基本收不到码</h2>
-      <p>中国大陆 +86 手机号无法通过 OpenAI 验证，公开接码网站里的 VoIP 虚拟号段也早就被批量滥用拉黑了。拿这些高污染号段反复点发送验证码，轻则永远收不到短信，重则直接弹 <code>Your account was flagged for potential abuse</code>。准备验证前先顺手检查网络环境，避开公用免费节点，开无痕浏览器并保持固定干净节点，再填海外实卡号码会稳得多。</p>
-
-      <h2>二、常见的处理方式</h2>
-      <p>下面按品类列大致起步价，具体在售档位、实时价格和余量直接看小店前台，下单会另收 3% 平台通道费。</p>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>方式</th>
-              <th>大致起步价</th>
-              <th>适合什么情况</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>长效实卡验证（常驻主力）</td>
-              <td class="num">几元起</td>
-              <td>适合自有账号过 Codex 首次绑定或按商品页规则取码，实际质保与是否支持二验以前台说明为准</td>
-            </tr>
-            <tr>
-              <td>单次实卡验证（不定期供应）</td>
-              <td class="num">几元起（看实时库存）</td>
-              <td>仅做单次绑定时可选，是否上架与换号规则以小店前台为准</td>
-            </tr>
-            <tr>
-              <td>已接马 Plus 独享成品号</td>
-              <td class="num">40+ 元起</td>
-              <td>已经完成手机验证，到手直接登 Codex；只保短时首登，适合代码存本地的用户</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2>三、ChatGPT 和 Codex 共享额度怎么看</h2>
-      <p>按 OpenAI 官方说明，ChatGPT 网页端和 Codex 共用同一个额度池。Plus 档位同时受 <strong>5 小时滚动窗口和每周上限</strong>两道限制，Pro 系列当前主要按每周上限控制，基础的 Instant 文字聊天不占共享池。平时在账号的 <strong>Settings → Usage</strong> 里就能看到剩余额度和恢复时间，不用猜。</p>
-
-      <h2>四、Plus 额度不够用时，要不要升 Pro</h2>
-      <p>按常见官方免密直充的大致档位，假设每小时有效开发时间值 100 元，可以粗算一下回本线。想按实时标价算含 3% 通道费后的实付，可以直接用 <a href="./index.html#calculator">首页小算盘</a>。</p>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>升级跨度</th>
-              <th>大致月费区间</th>
-              <th>每月多花参考</th>
-              <th>大约需要省出的工时</th>
-              <th>前提条件</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Plus → Pro100</td>
-              <td class="num">百元档 → 600+ 元档</td>
-              <td class="num">约多 500 元左右</td>
-              <td>5 小时以上</td>
-              <td>Pro100 只支持当前没有有效订阅的账号直充</td>
-            </tr>
-            <tr>
-              <td>Pro100 → Pro200</td>
-              <td class="num">600+ 元档 → 千元档</td>
-              <td class="num">约多 400 元左右</td>
-              <td>4 小时以上</td>
-              <td>Pro200 支持符合条件的覆盖升级，带官方账单</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="note-box">
-        实际消耗速度和模型版本、推理深度、项目上下文长度都有关，没法按固定次数估算。拿不准该不该升，先拿 Plus 跑满一周，记下自己被卡在限额里干等了几个小时再决定。
-      </div>
-
+      <div class="article-tag">Codex <span>·</span> <time datetime="2026-12-29">2026 年 12 月 29 日更新</time></div>
+      <h1>Codex 手机号验证怎么解决？收不到验证码时先查这几项</h1>
+      <p class="lead">看到 <code>Verify your phone number</code>，先看发送按钮写的是短信还是 WhatsApp。等错地方，反复点发送也看不到那条消息。</p>
+      <h2 id="prompt">先认清它要你填哪一种码</h2>
+      <p>如果页面让你选区号再填手机号，当前这一步需要验证手机。邮箱里的登录码和验证器的动态码都不能代替它。已经订阅 Plus，也可能在登录 Codex 时看到这一步。</p>
+      <p>如果页面直接要求输入 <code>Authenticator app</code> 的代码，打开之前绑定的验证器。第一次用可以看<a href="./2fa-login-and-free-fix.html">验证器里的 6 位码怎么找</a>。</p>
+      <h2 id="sms">短信迟迟不来，按这个顺序核对</h2>
+      <ol>
+      <li><strong>检查区号和号码。</strong> 看下拉框里的区号是否和手机号一致，尤其留意自动填充后有没有重复输入区号。</li>
+      <li><strong>核对发送渠道。</strong> 页面如果明确写着通过 WhatsApp 发送，就在对应号码的 WhatsApp 里找。只有页面提供短信选项时才能切回 SMS。</li>
+      <li><strong>确认号码能正常收信。</strong> 检查手机的垃圾短信和拦截记录。OpenAI 的手机验证不支持固定电话、VoIP 网络号码或 Google Voice 号码。</li>
+      <li>页面提示要等一段时间才可重试时，等提示到期再操作。若它明确要求换号，使用自己能持续接收短信的受支持手机号，保持同一个 OpenAI 账号登录。</li>
+      </ol>
+      <h2 id="support">验证依然失败，反馈时要写什么？</h2>
+      <p>记下出错时间、使用的是桌面应用还是命令行，以及页面上完整的报错文字。向 <a href="https://help.openai.com/">OpenAI 支持</a>提交时，截图遮住手机号和验证码。公开收件箱里的验证码别人也看得见，别拿它绑定存有工作资料的账号。</p>
+      <aside class="sources" aria-label="官方资料">
+        <h2>官方资料</h2>
+        <ul><li><a href="https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like" target="_blank" rel="noopener noreferrer">OpenAI 手机验证流程和支持的号码 ↗</a></li><li><a href="https://help.openai.com/en/articles/7967234-managing-multi-factor-authentication-mfa" target="_blank" rel="noopener noreferrer">OpenAI 多因素身份验证与恢复 ↗</a></li></ul>
+      </aside>
       <div class="postscript">
-        <p>实卡验证、已接马成品号和 Pro 官方直充在 <a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">漫雪AI源头小店 ↗</a> 里都有对应商品，实时库存和价格以前台为准。拿不准 Pro 兼容条件，可以联系客服 QQ <button type="button" class="copy-inline" onclick="copyTxt('528813706','已复制客服 QQ 528813706')">528813706</button> 或在群 <button type="button" class="copy-inline" onclick="copyTxt('1131014972','已复制 QQ 群 1131014972')">1131014972</button> 里问。</p>
+        <p>需要比较商品时，店内几元起的手机验证服务和 30 多元起的独享成品可以在<a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">漫雪AI源头小店 ↗</a>查看。长期使用的个人账号建议绑定自己保管的手机号。订单售后请加 QQ 群 <button type="button" class="copy-inline" onclick="copyText('1131014972', '已复制 QQ 群 1131014972')">1131014972</button>。</p>
       </div>
     </article>
-
     <section class="related">
-      <h2>其他记录</h2>
-      <ul>
-        <li><a href="./chatgpt-plus-recharge.html">没有外币卡时，ChatGPT Plus 几种开通方式的差别</a></li>
-        <li><a href="./gemini-pro-antigravity.html">Google Antigravity 报错排查与 Gemini 套餐区别</a></li>
-        <li><a href="./index.html">返回首页目录与 3% 通道费计算</a></li>
-      </ul>
+      <h2>相关笔记</h2>
+      <ul><li><a href="./2fa-login-and-free-fix.html">2FA 动态码在哪里看？</a></li><li><a href="./codex-usage-limits.html">额度查询与重置时间</a></li><li><a href="./codex-chatgpt-shared-usage.html">ChatGPT 和 Codex 共享额度吗？</a></li></ul>
     </section>
   </main>
-
-  <footer class="wrap">
-    漫雪AI笔记 · <a href="https://wzyp.cn/shop/manxueai" target="_blank" rel="noopener noreferrer">漫雪AI源头</a> ｜ 客服 QQ 528813706 ｜ 交流售后群 1131014972
-  </footer>
-  <div class="toast" id="toast"></div>
-  <script>
-    function copyTxt(t, m) {
-      var el = document.getElementById('toast');
-      var show = function (s) { el.textContent = s; el.classList.add('show'); setTimeout(function () { el.classList.remove('show'); }, 2000); };
-      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(function () { show(m); }).catch(function () { show('请手动复制 ' + t); }); }
-      else { show('请手动复制 ' + t); }
-    }
-  </script>
+  <footer class="wrap"><a href="./#articles">← 返回全部笔记</a> <a href="./#selector">按使用习惯选套餐 →</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./article.js" defer></script>
   <script src="./analytics.js" defer></script>
 </body>
 </html>

@@ -146,9 +146,7 @@
     if (copyBtn) {
       var txt = (copyBtn.textContent || '').trim();
       var cpos = detectPlacement(copyBtn);
-      if (txt.indexOf('528813706') !== -1) {
-        track('conversion', 'copy_qq', 'pos=' + cpos);
-      } else if (txt.indexOf('1131014972') !== -1) {
+      if (txt.indexOf('1131014972') !== -1) {
         track('conversion', 'copy_qq_group', 'pos=' + cpos);
       }
       return;
